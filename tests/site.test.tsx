@@ -13,6 +13,7 @@ import Home from "@/app/page";
 import LauncherPrivacy from "@/app/launcher/privacy/page";
 import CityGuidesPrivacy from "@/app/city-guides/privacy/page";
 import QrPrivacy from "@/app/tools/qr/privacy/page";
+import ScannerPrivacy from "@/app/tools/scanner/privacy/page";
 
 describe("Header", () => {
   it("links to every section in the main navigation", () => {
@@ -128,6 +129,26 @@ describe("QR Scanner & Maker privacy page", () => {
     expect(container).toHaveTextContent(/not backed up/);
     expect(container).toHaveTextContent(/Ad privacy choices/);
     expect(container).toHaveTextContent(/Google AdMob/);
+    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("Doc Scanner privacy page", () => {
+  it("states where scans stay, what ML Kit may send and the ads", async () => {
+    const { container } = render(<ScannerPrivacy />);
+    expect(screen.getByRole("heading", { level: 1, name: "Doc Scanner: Privacy Policy" })).toBeInTheDocument();
+    expect(screen.getByText("com.apravint.tools.scanner")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "Scanning and the camera" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "What Google Play services may send to Google" })).toBeInTheDocument();
+    expect(container).toHaveTextContent(/The app does not send your scans to us or to anyone else/);
+    expect(container).toHaveTextContent(/not included in Android backups/);
+    expect(container).toHaveTextContent(/Ad privacy choices/);
+    expect(container).toHaveTextContent(/There is no banner/);
+    expect(screen.getByRole("link", { name: "https://developers.google.com/ml-kit/android-data-disclosure" })).toHaveAttribute(
+      "href",
+      "https://developers.google.com/ml-kit/android-data-disclosure",
+    );
     expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
