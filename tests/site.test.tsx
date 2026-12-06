@@ -14,6 +14,7 @@ import LauncherPrivacy from "@/app/launcher/privacy/page";
 import CityGuidesPrivacy from "@/app/city-guides/privacy/page";
 import QrPrivacy from "@/app/tools/qr/privacy/page";
 import ScannerPrivacy from "@/app/tools/scanner/privacy/page";
+import PuthagamPrivacy from "@/app/tools/puthagam/privacy/page";
 
 describe("Header", () => {
   it("links to every section in the main navigation", () => {
@@ -149,6 +150,21 @@ describe("Doc Scanner privacy page", () => {
       "href",
       "https://developers.google.com/ml-kit/android-data-disclosure",
     );
+    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("Puthagam privacy page", () => {
+  it("states what the developer collects, what goes to the AI service and the ads", async () => {
+    const { container } = render(<PuthagamPrivacy />);
+    expect(screen.getByRole("heading", { level: 1, name: "Puthagam privacy policy" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "What the developer collects" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "What goes to your AI service" })).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Last updated: 6 December 2026/);
+    expect(container).toHaveTextContent(/Keystore-backed secure storage/);
+    expect(container).toHaveTextContent(/Ad privacy choices/);
+    expect(container).toHaveTextContent(/No ads are shown while a book is being written or read/);
     expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
