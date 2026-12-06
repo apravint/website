@@ -17,7 +17,7 @@ export default function LauncherPrivacy() {
         <h1 className="font-display text-4xl sm:text-5xl tracking-tight">IRAM Launcher — Privacy Policy</h1>
         <p className="mt-3 text-muted">For IRAM Launcher (com.apravint.iramlauncher), an Android home screen app by Pravin Tamilan.</p>
         <article className="mt-8 space-y-4 leading-relaxed [&_h2]:mt-8 [&_h2]:font-display [&_h2]:text-2xl [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1">
-          <p className="eyebrow">Last updated: November 22, 2026</p>
+          <p className="eyebrow">Last updated: December 6, 2026</p>
           <p>
             IRAM Launcher is a free home screen app with an optional one-time Pro purchase. It has no accounts and no
             sign-in, and it does not collect your name, email, contacts, location, photos or files.
@@ -45,11 +45,34 @@ export default function LauncherPrivacy() {
             anywhere.
           </p>
 
+          <h2>Notification dots</h2>
+          <p>
+            IRAM Launcher has an optional &quot;Notification dots&quot; setting, off by default, that puts a dot on
+            apps that have notifications waiting. If you turn it on, Android asks you to give the launcher
+            notification access. The launcher uses this only to know which apps have notifications. It does not
+            read, store or share what your notifications say, and nothing about your notifications leaves your
+            phone. You can turn notification access off at any time in your phone&apos;s settings.
+          </p>
+
+          <h2>Search</h2>
+          <p>
+            The search box finds apps on your phone and works out simple sums on your phone. If you tap &quot;Search
+            the web&quot; or &quot;Google Play&quot;, your search text is handed to the browser, search app or Play
+            Store you choose, under that app&apos;s privacy policy. The launcher does not send or keep your searches.
+          </p>
+
+          <h2>Ratings</h2>
+          <p>
+            After you have used the launcher for a while, it may once ask Google Play to show its rating dialog.
+            Ratings and reviews are handled by Google Play.
+          </p>
+
           <h2>Accessibility service (double-tap to lock)</h2>
           <p>
             IRAM Launcher has an optional &quot;Double-tap to lock&quot; setting, off by default. Android only lets a
             home screen app lock the phone through an accessibility service, so if you turn this on, the app asks
-            you to enable &quot;IRAM Launcher: double-tap to lock&quot; in your phone&apos;s accessibility settings.
+            you to enable &quot;IRAM Launcher: double-tap to lock&quot; in your phone&apos;s accessibility settings. (This setting is not
+            in every version of the app.)
             The service is used only to lock your screen when you double-tap an empty part of the home screen. It
             does not receive accessibility events, cannot read what is on your screen, and does not collect, store or
             share any information. You can turn it off at any time in your phone&apos;s accessibility settings.
