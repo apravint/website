@@ -3,7 +3,7 @@ import { Page } from "@/components/site/ui";
 
 export const metadata: Metadata = {
   title: "City Guides apps — Privacy Policy",
-  description: "Privacy policy for the City Guides travel apps by Pravin Tamilan on Google Play, including Dubai Travel Guide: Offline.",
+  description: "Privacy policy for the City Guides travel apps by Pravin Tamilan on Google Play: Dubai Travel Guide: Offline and Singapore Guide: Offline Map.",
   alternates: { canonical: "/city-guides/privacy/" },
 };
 
@@ -16,16 +16,17 @@ export default function CityGuidesPrivacy() {
     <Page>
       <div className="mx-auto max-w-2xl">
         <h1 className="font-display text-4xl sm:text-5xl tracking-tight">City Guides apps — Privacy Policy</h1>
-        <p className="mt-3 text-muted">
-          For the City Guides travel apps by Pravin Tamilan on Android. Currently: Dubai Travel Guide: Offline
-          (com.apravint.cityguide.dubai).
-        </p>
+        <p className="mt-3 text-muted">For the City Guides travel apps by Pravin Tamilan on Android:</p>
+        <ul className="mt-2 list-disc pl-5 text-muted">
+          <li>Dubai Travel Guide: Offline (com.apravint.cityguide.dubai)</li>
+          <li>Singapore Travel Guide: Offline, listed on Google Play as Singapore Guide: Offline Map (com.apravint.cityguide.singapore)</li>
+        </ul>
         <article className="mt-8 space-y-4 leading-relaxed [&_h2]:mt-8 [&_h2]:font-display [&_h2]:text-2xl [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1">
-          <p className="eyebrow">Last updated: November 23, 2026</p>
+          <p className="eyebrow">Last updated: December 7, 2026</p>
           <p>
             The City Guides apps are free, offline travel guides. They have no accounts and no sign-in, and they do
-            not ask for your name, email or phone number. This policy explains what happens to information when you
-            use them.
+            not ask for your name, email or phone number. Every City Guides app works the same way, so this policy
+            applies to each of them.
           </p>
 
           <h2>Location</h2>

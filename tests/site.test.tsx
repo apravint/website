@@ -105,10 +105,12 @@ describe("IRAM Launcher privacy policy", () => {
 });
 
 describe("City Guides privacy policy", () => {
-  it("names the Dubai app, discloses location, fetched data, AdMob and a contact", async () => {
+  it("names the Dubai and Singapore apps, discloses location, fetched data, AdMob and a contact", async () => {
     const { container } = render(<CityGuidesPrivacy />);
     expect(screen.getByRole("heading", { level: 1, name: "City Guides apps — Privacy Policy" })).toBeInTheDocument();
     expect(screen.getByText(/com\.apravint\.cityguide\.dubai/)).toBeInTheDocument();
+    expect(screen.getByText(/com\.apravint\.cityguide\.singapore/)).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Singapore Guide: Offline Map/);
     expect(container).toHaveTextContent(/only on your phone/);
     expect(container).toHaveTextContent(/Open-Meteo/);
     expect(container).toHaveTextContent(/European Central Bank/);
