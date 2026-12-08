@@ -15,6 +15,7 @@ import CityGuidesPrivacy from "@/app/city-guides/privacy/page";
 import QrPrivacy from "@/app/tools/qr/privacy/page";
 import ScannerPrivacy from "@/app/tools/scanner/privacy/page";
 import PuthagamPrivacy from "@/app/tools/puthagam/privacy/page";
+import AgePrivacy from "@/app/tools/age/privacy/page";
 
 describe("Header", () => {
   it("links to every section in the main navigation", () => {
@@ -165,6 +166,26 @@ describe("Puthagam privacy page", () => {
     expect(container).toHaveTextContent(/Keystore-backed secure storage/);
     expect(container).toHaveTextContent(/Ad privacy choices/);
     expect(container).toHaveTextContent(/No ads are shown while a book is being written or read/);
+    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("Age Calculator privacy page", () => {
+  it("states that dates stay on the phone, what is saved and the ads", async () => {
+    const { container } = render(<AgePrivacy />);
+    expect(screen.getByRole("heading", { level: 1, name: "Age Calculator: Privacy Policy" })).toBeInTheDocument();
+    expect(screen.getByText("com.apravint.tools.age")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 2, name: "The dates you enter" })).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Last updated: 6 December 2026/);
+    expect(container).toHaveTextContent(/The app never sends the dates you enter to us or to anyone else/);
+    expect(container).toHaveTextContent(/not included in Android backups/);
+    expect(container).toHaveTextContent(/one small banner at the bottom of the screen/);
+    expect(container).toHaveTextContent(/Ad privacy choices/);
+    expect(screen.getByRole("link", { name: "https://policies.google.com/technologies/partner-sites" })).toHaveAttribute(
+      "href",
+      "https://policies.google.com/technologies/partner-sites",
+    );
     expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
