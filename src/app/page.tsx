@@ -1,7 +1,32 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "@/components/site/JsonLd";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { PROJECTS } from "@/data/projects";
 import { APPS } from "@/data/apps";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
+const SITE_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.pravintamilan.com/#website",
+      url: "https://www.pravintamilan.com/",
+      name: "Pravin Tamilan",
+      inLanguage: ["en", "ta"],
+      publisher: { "@id": "https://www.pravintamilan.com/#person" },
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.pravintamilan.com/#person",
+      name: "Pravin Tamilan",
+      url: "https://www.pravintamilan.com/",
+      sameAs: ["https://github.com/apravint"],
+    },
+  ],
+};
 
 const STATS = [
   { value: "11", label: "creative apps" },
@@ -27,6 +52,7 @@ export default function Home() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <JsonLd data={SITE_LD} />
       <section className="pt-16 sm:pt-28 pb-16 sm:pb-24">
         <h1 className="font-display text-5xl sm:text-7xl tracking-tight leading-[1.05] max-w-4xl">
           I build operating systems for AI agents, and archives for Tamil literature.
