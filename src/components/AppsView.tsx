@@ -19,14 +19,19 @@ export default function AppsView() {
               {group.id}
             </h2>
             <p className="mt-2 text-sm text-muted max-w-2xl">
-              {group.intro}{" "}
-              <Link
-                href={group.privacy}
-                aria-label={`Privacy policy for the ${group.id} apps`}
-                className="text-accent hover:underline"
-              >
-                Privacy policy
-              </Link>
+              {group.intro}
+              {group.privacy && (
+                <>
+                  {" "}
+                  <Link
+                    href={group.privacy}
+                    aria-label={`Privacy policy for the ${group.id} apps`}
+                    className="text-accent hover:underline"
+                  >
+                    Privacy policy
+                  </Link>
+                </>
+              )}
             </p>
             <ul className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {apps.map((app) => (
@@ -54,6 +59,15 @@ export default function AppsView() {
                     <span className="sr-only">: {app.name}</span>
                     <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                   </a>
+                  {app.privacy && (
+                    <Link
+                      href={app.privacy}
+                      aria-label={`Privacy policy for ${app.name}`}
+                      className="mt-3 text-sm text-accent hover:underline self-start"
+                    >
+                      Privacy policy
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

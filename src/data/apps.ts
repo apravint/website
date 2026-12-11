@@ -1,4 +1,4 @@
-export type AppGroup = "Tamil reading & devotion" | "Desk Clock";
+export type AppGroup = "Tamil reading & devotion" | "Desk Clock" | "Tools" | "Travel guides";
 
 export interface PlayApp {
   /** Google Play package name. */
@@ -8,20 +8,31 @@ export interface PlayApp {
   summary: string;
   /** Path under public/. */
   icon: string;
+  /** The app's own privacy policy, for groups without a shared one. */
+  privacy?: string;
 }
 
 export const playUrl = (id: string) => `https://play.google.com/store/apps/details?id=${id}`;
 
-export const APP_GROUPS: { id: AppGroup; intro: string; privacy: string }[] = [
+export const APP_GROUPS: { id: AppGroup; intro: string; privacy?: string }[] = [
   {
     id: "Tamil reading & devotion",
-    intro: "Ten apps from one Flutter codebase: Tamil literature, scripture and daily tools, mostly offline.",
+    intro: "Thirteen apps from one Flutter codebase: Tamil literature, scripture and daily tools, mostly offline.",
     privacy: "/legal/?tab=privacy",
   },
   {
     id: "Desk Clock",
     intro: "Big, full-screen timers for a phone on a stand, with OLED black and burn-in protection.",
     privacy: "/desk-clock/privacy/",
+  },
+  {
+    id: "Tools",
+    intro: "Everyday tools that work offline and keep what you scan on your phone, plus a home-screen launcher.",
+  },
+  {
+    id: "Travel guides",
+    intro: "Offline city guides with a map, transport, weather and emergency help, in your language.",
+    privacy: "/city-guides/privacy/",
   },
 ];
 
@@ -97,6 +108,27 @@ export const APPS: PlayApp[] = [
     icon: "/apps/quran.png",
   },
   {
+    id: "io.tamilkavithai.proverbs",
+    name: "Tamil Proverbs: Pazhamozhi",
+    group: "Tamil reading & devotion",
+    summary: "6,900 Tamil proverbs with meanings, and a proverb a day as a card or a video.",
+    icon: "/apps/proverbs.png",
+  },
+  {
+    id: "io.tamilkavithai.babynames",
+    name: "Tamil Baby Names with Meaning",
+    group: "Tamil reading & devotion",
+    summary: "Pure Tamil and popular baby names for boys and girls, each with its meaning.",
+    icon: "/apps/baby-names.png",
+  },
+  {
+    id: "io.tamilkavithai.kambaramayanam",
+    name: "Kamba Ramayanam: Tamil Epic",
+    group: "Tamil reading & devotion",
+    summary: "Kambar's Tamil Ramayanam: over 10,000 verses by kandam and padalam, and a verse a day.",
+    icon: "/apps/kamba-ramayanam.png",
+  },
+  {
     id: "com.apravint.deskclock.clock",
     name: "Desk Clock: Nightstand & Night",
     group: "Desk Clock",
@@ -116,5 +148,43 @@ export const APPS: PlayApp[] = [
     group: "Desk Clock",
     summary: "A big interval timer and stopwatch for HIIT, Tabata and EMOM workouts.",
     icon: "/apps/desk-timer.png",
+  },
+  {
+    id: "com.apravint.tools.qr",
+    name: "QR Scanner & Maker: Offline",
+    group: "Tools",
+    summary: "Scan and make QR codes, even offline. Nothing you scan leaves your phone.",
+    icon: "/apps/qr.png",
+    privacy: "/tools/qr/privacy/",
+  },
+  {
+    id: "com.apravint.tools.scanner",
+    name: "Document Scanner to PDF",
+    group: "Tools",
+    summary: "Turn paper into a clean PDF, then name, share and save it. Scans stay on your phone.",
+    icon: "/apps/doc-scanner.png",
+    privacy: "/tools/scanner/privacy/",
+  },
+  {
+    id: "com.apravint.iramlauncher",
+    name: "IRAM Launcher: Tiling & Dock",
+    group: "Tools",
+    summary: "A home screen with Tiling, Dock and Taskbar styles and 43 colour themes.",
+    icon: "/apps/iram-launcher.png",
+    privacy: "/launcher/privacy/",
+  },
+  {
+    id: "com.apravint.cityguide.dubai",
+    name: "Dubai Travel Guide: Offline",
+    group: "Travel guides",
+    summary: "A Dubai guide in your language: offline map, metro, weather and emergency help.",
+    icon: "/apps/dubai-guide.png",
+  },
+  {
+    id: "com.apravint.cityguide.singapore",
+    name: "Singapore Guide: Offline Map",
+    group: "Travel guides",
+    summary: "A Singapore guide in your language: offline map, MRT, weather and emergency help.",
+    icon: "/apps/singapore-guide.png",
   },
 ];
