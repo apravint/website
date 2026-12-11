@@ -105,10 +105,17 @@ describe("AppsView", () => {
     }
   });
 
-  it("links each group to its privacy policy", () => {
+  it("links each group, or else each of its apps, to a privacy policy", () => {
     render(<AppsView />);
+    const href = (p: string) => p.replace(/\/(\?|$)/, "$1");
     for (const g of APP_GROUPS) {
-      expect(screen.getByRole("link", { name: `Privacy policy for the ${g.id} apps` })).toHaveAttribute("href", g.privacy.replace(/\/(\?|$)/, "$1"));
+      if (g.privacy) {
+        expect(screen.getByRole("link", { name: `Privacy policy for the ${g.id} apps` })).toHaveAttribute("href", href(g.privacy));
+      } else {
+        for (const a of APPS.filter((x) => x.group === g.id)) {
+          expect(screen.getByRole("link", { name: `Privacy policy for ${a.name}` })).toHaveAttribute("href", href(a.privacy!));
+        }
+      }
     }
   });
 

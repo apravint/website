@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/apps/" },
   title: "Android apps: Tamil literature, utilities and travel guides",
   description:
-    "Android apps by Pravin Tamilan on Google Play: Thirukkural, Tamil poems, Bhakti, Gita, Bible, Quran, Panchangam, Health A–Z and the Desk Clock timers.",
+    "Android apps by Pravin Tamilan on Google Play: Thirukkural, Tamil poems, Bhakti, Gita, Bible, Quran, Panchangam, Health A–Z, Tamil proverbs and baby names, Kamba Ramayanam, the Desk Clock timers, QR and document scanners, IRAM Launcher, and Dubai and Singapore travel guides.",
 };
 
 export default function Page() {

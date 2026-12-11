@@ -52,8 +52,8 @@ describe("NAV", () => {
 });
 
 describe("APPS", () => {
-  it("lists the 13 live Play apps with unique package names", () => {
-    expect(APPS).toHaveLength(13);
+  it("lists the 21 live Play apps with unique package names", () => {
+    expect(APPS).toHaveLength(21);
     const ids = APPS.map((a) => a.id);
     expect(new Set(ids).size).toBe(ids.length);
   });
@@ -65,6 +65,13 @@ describe("APPS", () => {
     expect(a.summary.length).toBeLessThanOrEqual(90);
     expect(a.icon).toMatch(/^\/apps\/[a-z-]+\.png$/);
     expect(existsSync(join(__dirname, "..", "public", a.icon))).toBe(true);
+  });
+
+  it("links every app to a privacy policy, its group's or its own", () => {
+    for (const a of APPS) {
+      const group = APP_GROUPS.find((g) => g.id === a.group)!;
+      expect(group.privacy ?? a.privacy).toMatch(/^\/[a-z/-]+\/(\?tab=privacy)?$/);
+    }
   });
 
   it("builds Google Play store links", () => {
