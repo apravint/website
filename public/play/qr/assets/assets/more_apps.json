@@ -1,0 +1,15 @@
+[
+  {"package": "io.ionic.starter.pravintest1", "name": "Tamil Kavithai", "tagline": "more_kavithai"},
+  {"package": "io.tamilkavithai.thirukkural", "name": "Thirukkural Daily", "tagline": "more_thirukkural"},
+  {"package": "io.tamilkavithai.bhakti", "name": "Bhakti Daily", "tagline": "more_bhakti"},
+  {"package": "io.tamilkavithai.statusmaker", "name": "Status Maker", "tagline": "more_statusmaker"},
+  {"package": "io.tamilkavithai.bharathi", "name": "Bharathiyar Kavithaigal", "tagline": "more_bharathi"},
+  {"package": "io.tamilkavithai.panchangam", "name": "Tamil Panchangam", "tagline": "more_panchangam"},
+  {"package": "io.tamilkavithai.gita", "name": "Bhagavad Gita", "tagline": "more_gita"},
+  {"package": "io.tamilkavithai.bible", "name": "Tamil Bible", "tagline": "more_bible"},
+  {"package": "io.tamilkavithai.quran", "name": "Quran in Tamil", "tagline": "more_quran"},
+  {"package": "io.tamilkavithai.health", "name": "Health A–Z", "tagline": "more_health"},
+  {"package": "com.apravint.deskclock.clock", "name": "Desk Clock", "tagline": "more_deskclock"},
+  {"package": "com.apravint.deskclock.focus", "name": "Desk Focus", "tagline": "more_deskfocus"},
+  {"package": "com.apravint.deskclock.timer", "name": "Desk Intervals", "tagline": "more_deskintervals"}
+]

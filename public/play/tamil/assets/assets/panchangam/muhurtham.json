@@ -1,0 +1,468 @@
+{
+ "updated": "2026-11-15",
+ "note": "Wedding subha muhurtham dates as published. Each date names the calendars that list it. Only Thirukanitham-era online Tamil calendars are used. Update yearly; a newer copy can be published in Firebase Remote Config under muhurtham_dates.",
+ "calendars": {
+  "astroved": {
+   "name": "AstroVed",
+   "url": "https://www.astroved.com/tamil/?p=4837"
+  },
+  "tamildot": {
+   "name": "Tamildot calendar",
+   "url": "https://calendar.tamildot.com/subha-muhurtham-dates"
+  }
+ },
+ "dates": {
+  "wedding": [
+   {
+    "date": "2026-11-01",
+    "sources": [
+     "astroved"
+    ]
+   },
+   {
+    "date": "2026-11-11",
+    "sources": [
+     "astroved"
+    ]
+   },
+   {
+    "date": "2026-11-15",
+    "sources": [
+     "astroved"
+    ]
+   },
+   {
+    "date": "2026-11-16",
+    "sources": [
+     "astroved"
+    ]
+   },
+   {
+    "date": "2026-11-20",
+    "sources": [
+     "astroved"
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "sources": [
+     "astroved"
+    ]
+   },
+   {
+    "date": "2026-12-04",
+    "sources": [
+     "astroved",
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2026-12-06",
+    "sources": [
+     "astroved",
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "sources": [
+     "astroved",
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2026-12-13",
+    "sources": [
+     "astroved",
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "sources": [
+     "astroved",
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-01-20",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-01-28",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-02-01",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-02-05",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-02-08",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-02-10",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-02-11",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-02-18",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-02-25",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-02-26",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-03-04",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-03-10",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-03-11",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-03-17",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-03-18",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-03-24",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-03-25",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-04-01",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-04-04",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-04-11",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-04-12",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-04-18",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-04-23",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-04-26",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-03",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-09",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-12",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-16",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-17",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-19",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-23",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-26",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-05-27",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-06-07",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-06-10",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-06-13",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-06-17",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-06-24",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-06-25",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-07-05",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-07-09",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-07-14",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-08-20",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-08-29",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-09-03",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-09-05",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-09-12",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-09-13",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-09-17",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-10-20",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-10-22",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-10-27",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-10-28",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-11-01",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-11-05",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-11-10",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-11-11",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-11-18",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-11-25",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-12-02",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-12-08",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-12-09",
+    "sources": [
+     "tamildot"
+    ]
+   },
+   {
+    "date": "2027-12-16",
+    "sources": [
+     "tamildot"
+    ]
+   }
+  ],
+  "housewarming": []
+ }
+}

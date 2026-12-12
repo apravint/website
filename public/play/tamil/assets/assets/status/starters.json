@@ -1,0 +1,341 @@
+{
+ "categories": [
+  {
+   "id": "good_morning",
+   "titleTa": "காலை வணக்கம்",
+   "icon": "wb_sunny",
+   "en": [
+    "Good morning! A new day, a fresh start.",
+    "Rise and shine. Today is yours to shape.",
+    "Morning tea, kind thoughts and a hopeful heart.",
+    "Wake up with a smile; the sun did too.",
+    "Good morning! May your day be lighter than your worries.",
+    "Every sunrise is a quiet second chance.",
+    "Start slow, breathe deep, then begin.",
+    "Good morning to the people who make my days brighter.",
+    "Let today be gentle with you.",
+    "A good morning starts with gratitude.",
+    "New light, new hope, new chances. Good morning!",
+    "Sending you sunshine for the day ahead."
+   ],
+   "ta": [
+    "காலை வணக்கம்! புதிய நாள், புதிய தொடக்கம்.",
+    "எழுந்திடு, ஒளிர்ந்திடு. இன்றைய நாள் உன் கையில்.",
+    "சூடான தேநீர், இனிய எண்ணங்கள், நம்பிக்கை நிறைந்த மனம்.",
+    "சூரியனைப் போல் புன்னகையுடன் எழுந்திடு.",
+    "காலை வணக்கம்! கவலைகளை விட இந்த நாள் இலகுவாக இருக்கட்டும்.",
+    "ஒவ்வொரு விடியலும் ஒரு புதிய வாய்ப்பு.",
+    "மெதுவாகத் தொடங்கு, ஆழ்ந்து மூச்சு விடு, பிறகு புறப்படு.",
+    "என் நாட்களை ஒளிரச் செய்பவர்களுக்கு காலை வணக்கம்.",
+    "இன்றைய நாள் உன்னிடம் கனிவாக இருக்கட்டும்.",
+    "நன்றியுணர்வுடன் தொடங்கும் காலையே நல்ல காலை.",
+    "புதிய ஒளி, புதிய நம்பிக்கை. காலை வணக்கம்!",
+    "இன்றைய நாளுக்காக உனக்கு கொஞ்சம் சூரிய ஒளி அனுப்புகிறேன்."
+   ]
+  },
+  {
+   "id": "good_night",
+   "titleTa": "இனிய இரவு",
+   "icon": "nightlight_round",
+   "en": [
+    "Good night. Let today's worries rest with the stars.",
+    "Sleep well; tomorrow is a clean page.",
+    "The moon is out, the day is done. Good night.",
+    "Rest your mind, you did enough today.",
+    "Sweet dreams and a peaceful night.",
+    "Good night to everyone who made today kinder.",
+    "Close your eyes and let the quiet hold you.",
+    "Tonight, rest. Tomorrow, rise again.",
+    "May your sleep be deep and your dreams be light.",
+    "Stars above, peace within. Good night.",
+    "Let go of the day and breathe easy.",
+    "Good night. See you in a brighter morning."
+   ],
+   "ta": [
+    "இனிய இரவு. இன்றைய கவலைகள் நட்சத்திரங்களுடன் ஓய்வெடுக்கட்டும்.",
+    "நன்றாக உறங்கு; நாளை ஒரு புதிய பக்கம்.",
+    "நிலவு வந்தது, நாள் முடிந்தது. இனிய இரவு.",
+    "மனதுக்கு ஓய்வு கொடு, இன்று நீ போதுமான அளவு செய்தாய்.",
+    "இனிய கனவுகளும் அமைதியான இரவும் உனக்கு.",
+    "இன்றைய நாளை இனிதாக்கிய அனைவருக்கும் இனிய இரவு.",
+    "கண்களை மூடு, அமைதி உன்னை அணைக்கட்டும்.",
+    "இன்றிரவு ஓய்வு. நாளை மீண்டும் எழுச்சி.",
+    "ஆழ்ந்த உறக்கமும் இலகுவான கனவுகளும் வரட்டும்.",
+    "மேலே நட்சத்திரங்கள், உள்ளே அமைதி. இனிய இரவு.",
+    "இன்றைய நாளை விட்டுவிடு, நிம்மதியாக மூச்சு விடு.",
+    "இனிய இரவு. ஒளிமயமான காலையில் சந்திப்போம்."
+   ]
+  },
+  {
+   "id": "love",
+   "titleTa": "காதல்",
+   "icon": "favorite",
+   "en": [
+    "You are my favourite place to be.",
+    "With you, ordinary days feel like festivals.",
+    "My heart learned a new language: you.",
+    "Some people are home. You are mine.",
+    "Every small moment with you is a big memory.",
+    "I smile more since you came along.",
+    "Love is when silence with you still feels full.",
+    "You make my world softer and brighter.",
+    "Holding your hand feels like holding hope.",
+    "In a crowd of faces, my eyes find you first.",
+    "You are the reason my heart hums.",
+    "Together is my favourite word."
+   ],
+   "ta": [
+    "நீதான் எனக்குப் பிடித்த இடம்.",
+    "உன்னுடன் இருந்தால் சாதாரண நாளும் திருவிழா.",
+    "என் இதயம் புதிய மொழி கற்றது: நீ.",
+    "சிலர் வீடு போன்றவர்கள். நீ என் வீடு.",
+    "உன்னுடன் கழியும் சிறு நொடியும் பெரிய நினைவு.",
+    "நீ வந்த பிறகு நான் அதிகம் புன்னகைக்கிறேன்.",
+    "உன்னுடன் மௌனமும் நிறைவாக இருப்பதே காதல்.",
+    "என் உலகத்தை மென்மையாகவும் ஒளியாகவும் மாற்றுகிறாய்.",
+    "உன் கையைப் பிடிப்பது நம்பிக்கையைப் பிடிப்பது போல.",
+    "கூட்டத்தில் என் கண்கள் முதலில் தேடுவது உன்னைத்தான்.",
+    "என் இதயம் பாடுவதற்குக் காரணம் நீ.",
+    "சேர்ந்திருப்பது எனக்குப் பிடித்த சொல்."
+   ]
+  },
+  {
+   "id": "friendship",
+   "titleTa": "நட்பு",
+   "icon": "diversity_3",
+   "en": [
+    "Good friends turn ordinary days into stories.",
+    "Distance means little when the bond is true.",
+    "Thank you for laughing at my worst jokes.",
+    "A good friend knows the story behind your smile.",
+    "Some friendships are quiet and still unbreakable.",
+    "Life is better with you in the frame.",
+    "Old friends, new memories.",
+    "You are my calm in every storm.",
+    "True friends stay even when the music stops.",
+    "To my friend: thank you for being you.",
+    "Friendship is two hearts sharing one umbrella.",
+    "With friends like you, every road feels shorter."
+   ],
+   "ta": [
+    "நல்ல நண்பர்கள் சாதாரண நாளையும் கதையாக்குகிறார்கள்.",
+    "உண்மையான உறவில் தூரம் ஒரு பொருட்டல்ல.",
+    "என் மோசமான நகைச்சுவைக்கும் சிரித்ததற்கு நன்றி.",
+    "நல்ல நண்பனுக்கு உன் புன்னகையின் பின்னால் உள்ள கதை தெரியும்.",
+    "சில நட்புகள் அமைதியானவை, ஆனால் உடையாதவை.",
+    "நீ இருக்கும் படத்தில் வாழ்க்கை அழகு.",
+    "பழைய நண்பர்கள், புதிய நினைவுகள்.",
+    "ஒவ்வொரு புயலிலும் நீதான் என் அமைதி.",
+    "இசை நின்றாலும் உண்மையான நண்பர்கள் உடன் நிற்பார்கள்.",
+    "என் நண்பனுக்கு: நீயாக இருப்பதற்கு நன்றி.",
+    "நட்பு என்பது ஒரே குடையைப் பகிரும் இரு இதயங்கள்.",
+    "உன்னைப் போன்ற நண்பன் இருந்தால் எந்தப் பாதையும் குறுகியது."
+   ]
+  },
+  {
+   "id": "motivation",
+   "titleTa": "ஊக்கம்",
+   "icon": "bolt",
+   "en": [
+    "Small steps every day still move mountains.",
+    "Begin with what is in your hands today.",
+    "Your pace is fine. Just keep going.",
+    "Doubt less, try more.",
+    "Hard days build strong people.",
+    "Waiting never finished anything. Begin.",
+    "Every fall teaches the next step.",
+    "Dreams need a plan and a little courage.",
+    "Progress, not perfection.",
+    "You are stronger than this moment.",
+    "Work quietly; let results make the noise.",
+    "Believe in the effort, not only the outcome."
+   ],
+   "ta": [
+    "தினமும் சிறு அடிகள் வைத்தால் மலையும் நகரும்.",
+    "இன்று உன் கையில் இருப்பதைக் கொண்டே தொடங்கு.",
+    "உன் வேகம் சரிதான். தொடர்ந்து நட.",
+    "சந்தேகத்தைக் குறை, முயற்சியைக் கூட்டு.",
+    "கடினமான நாட்களே வலிமையானவர்களை உருவாக்குகின்றன.",
+    "காத்திருப்பு எதையும் முடித்ததில்லை. தொடங்கு.",
+    "ஒவ்வொரு வீழ்ச்சியும் அடுத்த அடியைக் கற்றுத் தருகிறது.",
+    "கனவுக்குத் தேவை ஒரு திட்டமும் கொஞ்சம் துணிவும்.",
+    "முழுமை அல்ல, முன்னேற்றமே முக்கியம்.",
+    "இந்த நொடியை விட நீ வலிமையானவன்.",
+    "அமைதியாக உழை; வெற்றி சத்தம் போடட்டும்.",
+    "முடிவை மட்டுமல்ல, முயற்சியையும் நம்பு."
+   ]
+  },
+  {
+   "id": "life",
+   "titleTa": "வாழ்க்கை",
+   "icon": "spa",
+   "en": [
+    "Life is short. Be kind anyway.",
+    "Keep the memories; let the clutter go.",
+    "Not every day is good, but there is good in every day.",
+    "Slow down. You are allowed to enjoy this.",
+    "Simple living, grateful heart.",
+    "Care for what matters and watch it bloom.",
+    "Peace is choosing what not to carry.",
+    "Some chapters end so better ones can begin.",
+    "Be the calm you wish to see.",
+    "Today will not come again. Use it well.",
+    "Laugh often, forgive quickly, love deeply.",
+    "Happiness hides in small, ordinary things."
+   ],
+   "ta": [
+    "வாழ்க்கை சிறியது. இருந்தாலும் கனிவாக இரு.",
+    "நினைவுகளை வைத்துக்கொள்; குப்பைகளை விட்டுவிடு.",
+    "எல்லா நாளும் நல்லதல்ல, ஆனால் ஒவ்வொரு நாளிலும் நல்லது உண்டு.",
+    "மெதுவாக நட. இதை ரசிக்க உனக்கு உரிமை உண்டு.",
+    "எளிய வாழ்க்கை, நன்றியுள்ள மனம்.",
+    "முக்கியமானதைப் பேணு, அது மலர்வதைப் பார்.",
+    "எதைச் சுமக்கக் கூடாது என்று தேர்வதே அமைதி.",
+    "சில அத்தியாயங்கள் முடிவது சிறந்தவை தொடங்கத்தான்.",
+    "நீ காண விரும்பும் அமைதியாக நீயே இரு.",
+    "இன்று மீண்டும் வராது. நன்றாகப் பயன்படுத்து.",
+    "அடிக்கடி சிரி, விரைவில் மன்னி, ஆழமாக நேசி.",
+    "மகிழ்ச்சி சிறிய, சாதாரண விஷயங்களில் ஒளிந்திருக்கிறது."
+   ]
+  },
+  {
+   "id": "missing_you",
+   "titleTa": "உன் நினைவு",
+   "icon": "hourglass_bottom",
+   "en": [
+    "Missing you is the loudest quiet I know.",
+    "Some days I just wish you were here.",
+    "Distance keeps us apart, memories keep us close.",
+    "Your empty chair still feels warm.",
+    "I count the days till I see you again.",
+    "Every song reminds me of you today.",
+    "Far from my eyes, never from my heart.",
+    "Thinking of you, as always.",
+    "The moon I see tonight, you see too.",
+    "Come back soon; the stories are piling up.",
+    "Missing the sound of your laugh.",
+    "Wherever you are, I hope you are smiling."
+   ],
+   "ta": [
+    "உன் நினைவு எனக்குத் தெரிந்த மிகப் பெரிய மௌனம்.",
+    "சில நாட்கள் நீ இங்கே இருந்தால் போதும் என்று தோன்றுகிறது.",
+    "தூரம் பிரிக்கிறது, நினைவுகள் இணைக்கின்றன.",
+    "நீ அமர்ந்த நாற்காலி இன்னும் கதகதப்பாக இருக்கிறது.",
+    "உன்னைச் சந்திக்கும் நாளை எண்ணிக்கொண்டிருக்கிறேன்.",
+    "இன்று ஒவ்வொரு பாடலும் உன்னை நினைவூட்டுகிறது.",
+    "கண்களுக்குத் தூரம், இதயத்துக்கு அருகில்.",
+    "எப்போதும் போல உன்னையே நினைக்கிறேன்.",
+    "இன்றிரவு நான் பார்க்கும் நிலவை நீயும் பார்க்கிறாய்.",
+    "சீக்கிரம் வா; சொல்ல வேண்டிய கதைகள் குவிகின்றன.",
+    "உன் சிரிப்பின் ஓசையை இழந்து தவிக்கிறேன்.",
+    "நீ எங்கிருந்தாலும் புன்னகையுடன் இருப்பாய் என நம்புகிறேன்."
+   ]
+  },
+  {
+   "id": "birthday",
+   "titleTa": "பிறந்தநாள்",
+   "icon": "cake",
+   "en": [
+    "Happy birthday! May this year be your best one yet.",
+    "Wishing you joy, health and a lot of cake.",
+    "Another year wiser, kinder and more wonderful.",
+    "Happy birthday to someone who makes life brighter.",
+    "May all your wishes find their way to you.",
+    "Celebrate yourself today. You deserve it.",
+    "Cheers to new adventures and old friends.",
+    "Happy birthday! Keep shining, keep smiling.",
+    "One more candle, one more reason to celebrate you.",
+    "May your day be as lovely as your heart.",
+    "Happy birthday! The world is better with you in it.",
+    "Here is to laughter, love and a year full of good news."
+   ],
+   "ta": [
+    "பிறந்தநாள் வாழ்த்துகள்! இந்த ஆண்டு உன் சிறந்த ஆண்டாக இருக்கட்டும்.",
+    "மகிழ்ச்சியும் ஆரோக்கியமும் நிறைய கேக்கும் உனக்கு!",
+    "இன்னொரு ஆண்டு, இன்னும் அதிக ஞானம், இன்னும் அதிக அழகு.",
+    "வாழ்க்கையை ஒளிரச் செய்பவருக்கு பிறந்தநாள் வாழ்த்துகள்.",
+    "உன் ஆசைகள் எல்லாம் உன்னைத் தேடி வரட்டும்.",
+    "இன்று உன்னைக் கொண்டாடு. அதற்கு நீ தகுதியானவன்.",
+    "புதிய பயணங்களுக்கும் பழைய நண்பர்களுக்கும் வாழ்த்துகள்.",
+    "பிறந்தநாள் வாழ்த்துகள்! ஒளிர்ந்திடு, புன்னகைத்திடு.",
+    "இன்னொரு மெழுகுவர்த்தி, உன்னைக் கொண்டாட இன்னொரு காரணம்.",
+    "உன் இதயம் போலவே உன் நாளும் இனிமையாக இருக்கட்டும்.",
+    "பிறந்தநாள் வாழ்த்துகள்! நீ இருப்பதால் உலகம் அழகு.",
+    "சிரிப்பும் அன்பும் நல்ல செய்திகளும் நிறைந்த ஆண்டாக அமையட்டும்."
+   ]
+  },
+  {
+   "id": "anniversary",
+   "titleTa": "திருமண நாள்",
+   "icon": "volunteer_activism",
+   "en": [
+    "Happy anniversary! Still choosing each other, every day.",
+    "Years together, and the story keeps getting better.",
+    "Here is to love that grows quietly and stays.",
+    "Happy anniversary to my favourite person.",
+    "Two hearts, one journey, countless memories.",
+    "May your love keep growing, year after year.",
+    "Thank you for every ordinary day that felt special.",
+    "Happy anniversary! Same love, deeper roots.",
+    "Celebrating the years and the tiny moments in between.",
+    "To many more years of laughter and tea together.",
+    "Love is a long walk with the right person.",
+    "Happy anniversary! You two make love look easy."
+   ],
+   "ta": [
+    "திருமண நாள் வாழ்த்துகள்! ஒவ்வொரு நாளும் ஒருவரையொருவர் தேர்ந்தெடுக்கிறோம்.",
+    "ஆண்டுகள் கடந்தும் நம் கதை இன்னும் அழகாகிறது.",
+    "அமைதியாக வளர்ந்து நிலைக்கும் அன்புக்கு வாழ்த்துகள்.",
+    "எனக்குப் பிடித்தமானவருக்கு திருமண நாள் வாழ்த்துகள்.",
+    "இரு இதயங்கள், ஒரே பயணம், எண்ணற்ற நினைவுகள்.",
+    "ஆண்டுதோறும் உங்கள் அன்பு வளரட்டும்.",
+    "சாதாரண நாட்களையும் சிறப்பாக்கியதற்கு நன்றி.",
+    "திருமண நாள் வாழ்த்துகள்! அதே அன்பு, ஆழமான வேர்கள்.",
+    "ஆண்டுகளையும் இடையிலுள்ள சிறு நொடிகளையும் கொண்டாடுவோம்.",
+    "இன்னும் பல ஆண்டுகள் சிரிப்பும் தேநீரும் சேர்ந்தே தொடரட்டும்.",
+    "சரியான துணையுடன் நீண்ட நடையே அன்பு.",
+    "திருமண நாள் வாழ்த்துகள்! அன்பை எளிதாகக் காட்டுகிறீர்கள்."
+   ]
+  },
+  {
+   "id": "festivals",
+   "titleTa": "பண்டிகைகள்",
+   "icon": "celebration",
+   "en": [
+    "Happy New Year! New hopes, new joys, new beginnings.",
+    "Happy Pongal! May your home overflow with joy and harvest.",
+    "Happy Tamil New Year! Wishing you a year of prosperity.",
+    "Happy Diwali! May light win in every corner of your life.",
+    "Eid Mubarak! Peace, blessings and sweet moments to you.",
+    "Merry Christmas! Warm wishes for joy and togetherness.",
+    "Happy festival! Celebrate with family, food and laughter.",
+    "Happy Sankranti! Sweet harvest, sweeter days ahead.",
+    "Happy Navratri! Nine nights of light, music and devotion.",
+    "Happy Onam! Flowers, feasts and family for you.",
+    "Wishing you a festival full of colour and kindness.",
+    "May this festive season bring peace to your home."
+   ],
+   "ta": [
+    "புத்தாண்டு வாழ்த்துகள்! புதிய நம்பிக்கை, புதிய மகிழ்ச்சி, புதிய தொடக்கம்.",
+    "பொங்கல் வாழ்த்துகள்! உங்கள் இல்லம் மகிழ்ச்சியால் பொங்கட்டும்.",
+    "தமிழ்ப் புத்தாண்டு வாழ்த்துகள்! வளம் நிறைந்த ஆண்டாக அமையட்டும்.",
+    "தீபாவளி வாழ்த்துகள்! உங்கள் வாழ்வின் ஒவ்வொரு மூலையிலும் ஒளி வெல்லட்டும்.",
+    "ஈத் முபாரக்! அமைதியும் அருளும் இனிய தருணங்களும் உங்களுக்கு.",
+    "கிறிஸ்துமஸ் வாழ்த்துகள்! மகிழ்ச்சியும் ஒற்றுமையும் நிறைந்த நாளாகட்டும்.",
+    "பண்டிகை வாழ்த்துகள்! குடும்பம், விருந்து, சிரிப்புடன் கொண்டாடுங்கள்.",
+    "மகர சங்கராந்தி வாழ்த்துகள்! இனிய அறுவடை, இனிய நாட்கள்.",
+    "நவராத்திரி வாழ்த்துகள்! ஒளியும் இசையும் பக்தியும் நிறைந்த ஒன்பது இரவுகள்.",
+    "ஓணம் வாழ்த்துகள்! பூக்களும் விருந்தும் குடும்பமும் உங்களுக்கு.",
+    "வண்ணமும் கனிவும் நிறைந்த பண்டிகையாக அமையட்டும்.",
+    "இந்தப் பண்டிகைக் காலம் உங்கள் இல்லத்தில் அமைதியைத் தரட்டும்."
+   ]
+  },
+  {
+   "id": "wisdom",
+   "titleTa": "திருக்குறள் ஞானம்",
+   "icon": "auto_stories",
+   "en": [],
+   "ta": []
+  }
+ ]
+}

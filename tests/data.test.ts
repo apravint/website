@@ -74,6 +74,16 @@ describe("APPS", () => {
     }
   });
 
+  it("points web versions at builds that exist under public/play/", () => {
+    const withWeb = APPS.filter((a) => a.web);
+    expect(withWeb.length).toBeGreaterThan(0);
+    for (const a of withWeb) {
+      expect(a.web).toMatch(/^\/play\/[a-z-]+\/(\?app=[a-z]+)?$/);
+      const dir = a.web!.split("?")[0];
+      expect(existsSync(join(__dirname, "..", "public", dir, "index.html"))).toBe(true);
+    }
+  });
+
   it("builds Google Play store links", () => {
     expect(playUrl("io.tamilkavithai.gita")).toBe("https://play.google.com/store/apps/details?id=io.tamilkavithai.gita");
   });
