@@ -17,10 +17,11 @@ export default function LauncherPrivacy() {
         <h1 className="font-display text-4xl sm:text-5xl tracking-tight">IRAM Launcher — Privacy Policy</h1>
         <p className="mt-3 text-muted">For IRAM Launcher (com.apravint.iramlauncher), an Android home screen app by Pravin Tamilan.</p>
         <article className="mt-8 space-y-4 leading-relaxed [&_h2]:mt-8 [&_h2]:font-display [&_h2]:text-2xl [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1">
-          <p className="eyebrow">Last updated: December 6, 2026</p>
+          <p className="eyebrow">Last updated: December 12, 2026</p>
           <p>
             IRAM Launcher is a free home screen app with an optional one-time Pro purchase. It has no accounts and no
-            sign-in, and it does not collect your name, email, contacts, location, photos or files.
+            sign-in, and it does not collect your name, email, contacts, location, photos or files. The optional
+            contacts search described below reads your contacts on your phone only; they are never sent anywhere.
           </p>
 
           <h2>Your apps</h2>
@@ -32,8 +33,9 @@ export default function LauncherPrivacy() {
 
           <h2>What stays on your phone</h2>
           <p>
-            Your pinned apps, recently opened apps, chosen style, theme and icon pack, your home screen widgets, and
-            any theme trial are stored only on your phone. They are never sent to us. Uninstalling the app deletes
+            Your pinned apps and folders, recently opened apps, chosen style, theme and icon pack, your home screen
+            widgets, your gesture and one-handed settings, the apps you chose for focus mode, and any theme trial are
+            stored only on your phone. They are never sent to us. Uninstalling the app deletes
             them.
           </p>
 
@@ -56,9 +58,22 @@ export default function LauncherPrivacy() {
 
           <h2>Search</h2>
           <p>
-            The search box finds apps on your phone and works out simple sums on your phone. If you tap &quot;Search
-            the web&quot; or &quot;Google Play&quot;, your search text is handed to the browser, search app or Play
-            Store you choose, under that app&apos;s privacy policy. The launcher does not send or keep your searches.
+            The search box finds apps, your phone&apos;s settings screens and app shortcuts on your phone, and works
+            out simple sums on your phone. If you set a timer or an alarm from search, it is handed to your
+            phone&apos;s clock app. If you tap &quot;Search the web&quot; or &quot;Google Play&quot;, your search text
+            is handed to the browser, search app or Play Store you choose, under that app&apos;s privacy policy. The
+            launcher does not send or keep your searches.
+          </p>
+
+          <h2>Contacts search</h2>
+          <p>
+            IRAM Launcher has an optional &quot;Search contacts&quot; setting, off by default. If you turn it on, the
+            app first explains what it does, then Android asks you to allow the launcher to read your contacts. The
+            launcher then reads only the names and phone numbers that match what you type, on your phone, to show
+            them in search with buttons to call or message. Calling and messaging open your phone&apos;s own phone
+            and messages apps. Your contacts are never stored by the launcher, never sent to us or to anyone else,
+            and never used for ads. You can turn the setting off at any time, and remove the launcher&apos;s
+            contacts permission in your phone&apos;s settings.
           </p>
 
           <h2>Ratings</h2>
@@ -69,7 +84,8 @@ export default function LauncherPrivacy() {
 
           <h2>Accessibility service (double-tap to lock)</h2>
           <p>
-            IRAM Launcher has an optional &quot;Double-tap to lock&quot; setting, off by default. Android only lets a
+            IRAM Launcher can lock the phone when you double-tap the home screen, if you choose &quot;Lock
+            screen&quot; for double-tap in its Gestures settings (off by default). Android only lets a
             home screen app lock the phone through an accessibility service, so if you turn this on, the app asks
             you to enable &quot;IRAM Launcher: double-tap to lock&quot; in your phone&apos;s accessibility settings. (This setting is not
             in every version of the app.)
@@ -103,7 +119,8 @@ export default function LauncherPrivacy() {
           <h2>System settings</h2>
           <p>
             The quick settings buttons open your phone&apos;s own settings screens (such as Internet, Bluetooth and
-            Display). The launcher does not read or change those settings itself.
+            Display). The launcher does not read or change those settings itself. &quot;More apps&quot; opens our
+            other apps&apos; pages on Google Play.
           </p>
 
           <h2>Children</h2>
