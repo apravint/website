@@ -14,8 +14,15 @@ export default function AppsView() {
       {APP_GROUPS.map((group) => {
         const apps = APPS.filter((a) => a.group === group.id);
         return (
-          <section key={group.id} aria-labelledby={`group-${apps[0].id}`} className="mb-14">
-            <h2 id={`group-${apps[0].id}`} className="font-display text-3xl tracking-tight">
+          <section
+            key={group.id}
+            aria-labelledby={`group-${apps[0].id}`}
+            className="mb-14"
+          >
+            <h2
+              id={`group-${apps[0].id}`}
+              className="font-display text-3xl tracking-tight"
+            >
               {group.id}
             </h2>
             <p className="mt-2 text-sm text-muted max-w-2xl">
@@ -46,19 +53,29 @@ export default function AppsView() {
                     />
                     <div className="min-w-0">
                       <h3 className="font-medium leading-snug">{app.name}</h3>
-                      <p className="mt-1 text-sm text-muted leading-relaxed">{app.summary}</p>
+                      <p className="mt-1 text-sm text-muted leading-relaxed">
+                        {app.summary}
+                      </p>
                     </div>
                   </div>
-                  <a
-                    href={playUrl(app.id)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn mt-5 self-start"
-                  >
-                    Get it on Google Play
-                    <span className="sr-only">: {app.name}</span>
-                    <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
-                  </a>
+                  <div className="mt-5 flex flex-wrap gap-2">
+                    <a
+                      href={playUrl(app.id)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn"
+                    >
+                      Get it on Google Play
+                      <span className="sr-only">: {app.name}</span>
+                      <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+                    </a>
+                    {app.web && (
+                      <a href={app.web} className="btn">
+                        Try it in your browser
+                        <span className="sr-only">: {app.name}</span>
+                      </a>
+                    )}
+                  </div>
                   {app.privacy && (
                     <Link
                       href={app.privacy}

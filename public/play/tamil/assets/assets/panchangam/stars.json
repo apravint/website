@@ -1,0 +1,312 @@
+{
+ "source": "Positions J2000 from the Yale Bright Star Catalogue (public domain); yogatara identifications as commonly used in Indian astronomy.",
+ "stars": [
+  {
+   "id": "nak1",
+   "nakshatra": 1,
+   "en": "Sheratan",
+   "designation": "β Ari",
+   "ra": 28.66,
+   "dec": 20.8081,
+   "mag": 2.6
+  },
+  {
+   "id": "nak2",
+   "nakshatra": 2,
+   "en": "41 Arietis",
+   "designation": "41 Ari",
+   "ra": 42.4958,
+   "dec": 27.2606,
+   "mag": 3.6
+  },
+  {
+   "id": "nak3",
+   "nakshatra": 3,
+   "en": "Alcyone (Pleiades)",
+   "designation": "η Tau",
+   "ra": 56.8713,
+   "dec": 24.105,
+   "mag": 2.9
+  },
+  {
+   "id": "nak4",
+   "nakshatra": 4,
+   "en": "Aldebaran",
+   "designation": "α Tau",
+   "ra": 68.98,
+   "dec": 16.5092,
+   "mag": 0.85
+  },
+  {
+   "id": "nak5",
+   "nakshatra": 5,
+   "en": "Meissa",
+   "designation": "λ Ori",
+   "ra": 83.7846,
+   "dec": 9.9342,
+   "mag": 3.4
+  },
+  {
+   "id": "nak6",
+   "nakshatra": 6,
+   "en": "Betelgeuse",
+   "designation": "α Ori",
+   "ra": 88.7929,
+   "dec": 7.4069,
+   "mag": 0.5
+  },
+  {
+   "id": "nak7",
+   "nakshatra": 7,
+   "en": "Pollux",
+   "designation": "β Gem",
+   "ra": 116.3287,
+   "dec": 28.0261,
+   "mag": 1.14
+  },
+  {
+   "id": "nak8",
+   "nakshatra": 8,
+   "en": "Asellus Australis",
+   "designation": "δ Cnc",
+   "ra": 131.1712,
+   "dec": 18.1542,
+   "mag": 3.9
+  },
+  {
+   "id": "nak9",
+   "nakshatra": 9,
+   "en": "ε Hydrae",
+   "designation": "ε Hya",
+   "ra": 131.6938,
+   "dec": 6.4189,
+   "mag": 3.4
+  },
+  {
+   "id": "nak10",
+   "nakshatra": 10,
+   "en": "Regulus",
+   "designation": "α Leo",
+   "ra": 152.0929,
+   "dec": 11.9672,
+   "mag": 1.35
+  },
+  {
+   "id": "nak11",
+   "nakshatra": 11,
+   "en": "Zosma",
+   "designation": "δ Leo",
+   "ra": 168.5271,
+   "dec": 20.5236,
+   "mag": 2.56
+  },
+  {
+   "id": "nak12",
+   "nakshatra": 12,
+   "en": "Denebola",
+   "designation": "β Leo",
+   "ra": 177.265,
+   "dec": 14.5719,
+   "mag": 2.1
+  },
+  {
+   "id": "nak13",
+   "nakshatra": 13,
+   "en": "Algorab",
+   "designation": "δ Crv",
+   "ra": 187.4663,
+   "dec": -16.5156,
+   "mag": 2.9
+  },
+  {
+   "id": "nak14",
+   "nakshatra": 14,
+   "en": "Spica",
+   "designation": "α Vir",
+   "ra": 201.2983,
+   "dec": -11.1614,
+   "mag": 0.97
+  },
+  {
+   "id": "nak15",
+   "nakshatra": 15,
+   "en": "Arcturus",
+   "designation": "α Boo",
+   "ra": 213.9154,
+   "dec": 19.1825,
+   "mag": -0.05
+  },
+  {
+   "id": "nak16",
+   "nakshatra": 16,
+   "en": "Zubenelgenubi",
+   "designation": "α Lib",
+   "ra": 222.7196,
+   "dec": -16.0417,
+   "mag": 2.75
+  },
+  {
+   "id": "nak17",
+   "nakshatra": 17,
+   "en": "Dschubba",
+   "designation": "δ Sco",
+   "ra": 240.0833,
+   "dec": -22.6217,
+   "mag": 2.3
+  },
+  {
+   "id": "nak18",
+   "nakshatra": 18,
+   "en": "Antares",
+   "designation": "α Sco",
+   "ra": 247.3521,
+   "dec": -26.4319,
+   "mag": 1.06
+  },
+  {
+   "id": "nak19",
+   "nakshatra": 19,
+   "en": "Shaula",
+   "designation": "λ Sco",
+   "ra": 263.4021,
+   "dec": -37.1039,
+   "mag": 1.63
+  },
+  {
+   "id": "nak20",
+   "nakshatra": 20,
+   "en": "Kaus Media",
+   "designation": "δ Sgr",
+   "ra": 275.2483,
+   "dec": -29.8281,
+   "mag": 2.7
+  },
+  {
+   "id": "nak21",
+   "nakshatra": 21,
+   "en": "Nunki",
+   "designation": "σ Sgr",
+   "ra": 283.8163,
+   "dec": -26.2967,
+   "mag": 2.05
+  },
+  {
+   "id": "nak22",
+   "nakshatra": 22,
+   "en": "Altair",
+   "designation": "α Aql",
+   "ra": 297.6958,
+   "dec": 8.8683,
+   "mag": 0.77
+  },
+  {
+   "id": "nak23",
+   "nakshatra": 23,
+   "en": "Rotanev",
+   "designation": "β Del",
+   "ra": 309.3871,
+   "dec": 14.5953,
+   "mag": 3.6
+  },
+  {
+   "id": "nak24",
+   "nakshatra": 24,
+   "en": "λ Aquarii",
+   "designation": "λ Aqr",
+   "ra": 343.1538,
+   "dec": -7.5797,
+   "mag": 3.7
+  },
+  {
+   "id": "nak25",
+   "nakshatra": 25,
+   "en": "Markab",
+   "designation": "α Peg",
+   "ra": 346.1904,
+   "dec": 15.2053,
+   "mag": 2.5
+  },
+  {
+   "id": "nak26",
+   "nakshatra": 26,
+   "en": "Algenib",
+   "designation": "γ Peg",
+   "ra": 3.3092,
+   "dec": 15.1836,
+   "mag": 2.8
+  },
+  {
+   "id": "nak27",
+   "nakshatra": 27,
+   "en": "ζ Piscium",
+   "designation": "ζ Psc",
+   "ra": 18.4329,
+   "dec": 7.5756,
+   "mag": 5.2
+  },
+  {
+   "id": "sirius",
+   "ta": "மிருகவியாதன்",
+   "en": "Sirius",
+   "ra": 101.2871,
+   "dec": -16.7161,
+   "mag": -1.46
+  },
+  {
+   "id": "canopus",
+   "ta": "அகத்தியர்",
+   "en": "Canopus (Agathiyar)",
+   "ra": 95.9879,
+   "dec": -52.6956,
+   "mag": -0.74
+  },
+  {
+   "id": "vega",
+   "ta": "அபிஜித்",
+   "en": "Vega (Abhijit)",
+   "ra": 279.2346,
+   "dec": 38.7836,
+   "mag": 0.03
+  },
+  {
+   "id": "capella",
+   "ta": "பிரம்மஹிருதயம்",
+   "en": "Capella",
+   "ra": 79.1725,
+   "dec": 45.9981,
+   "mag": 0.08
+  },
+  {
+   "id": "rigel",
+   "ta": "ரிகல்",
+   "en": "Rigel",
+   "ra": 78.6346,
+   "dec": -8.2017,
+   "mag": 0.13
+  },
+  {
+   "id": "procyon",
+   "ta": "புரோசியான்",
+   "en": "Procyon",
+   "ra": 114.8254,
+   "dec": 5.225,
+   "mag": 0.34
+  },
+  {
+   "id": "deneb",
+   "ta": "டெனெப்",
+   "en": "Deneb",
+   "ra": 310.3579,
+   "dec": 45.2803,
+   "mag": 1.25
+  },
+  {
+   "id": "polaris",
+   "ta": "துருவ நட்சத்திரம்",
+   "en": "Polaris (Dhruva)",
+   "ra": 37.9546,
+   "dec": 89.2642,
+   "mag": 1.98
+  }
+ ]
+}

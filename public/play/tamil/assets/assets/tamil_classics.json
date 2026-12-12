@@ -1,0 +1,58 @@
+{
+ "categories": {
+  "kalamegam_sledai": {
+   "title": "காளமேகப் புலவர் சிலேடை (Kalamegampulavar Sledai)",
+   "description": "Poetic wordplay and double meanings (Sledai) by Kalamega Pulavar.",
+   "poems": [
+    {
+     "number": 1,
+     "poet": "காளமேகப் புலவர் (பாம்பு & எள்)",
+     "tamil": [
+      "ஆடிக்குடத்தடையும் ஆடும்போதேயிரையும்",
+      "மூடித் திறக்கின் முகம்காட்டும் - ஓடிவந்து",
+      "குத்துவிடம் தீர்க்கும் குவலயத்தில் ஈதன்றோ",
+      "ஒப்பாம் எள்ளோடு பாம்பென்று ஓது."
+     ],
+     "english": "Double Meaning (Snake vs Sesame Seed):\n- The snake moves curves, enters container, hisses, shows face, bites and leaves venom.\n- The sesame seed is crushed in oil press (aadi), fills pot (kudathu adaiyum), makes sound (iraiyum), when opened shows oil surface, cures diseases.",
+     "explanation": "விளக்கம் (சிலேடை): எள்ளும் பாம்பும் ஒன்றே என்று சொல். எள் செக்கிலாடும்போது எண்ணெயாகி குடத்தில் அடையும், ஆட்டும்போது இரைச்சல் தரும், மூடி திறந்தால் முகம் காட்டும், உடலுக்கு வலிமை தந்து பிணி தீர்க்கும். பாம்பு படம் எடுத்து ஆடும், பெட்டியில் அடங்கும், சீறும், பெட்டியைத் திறந்தால் முகம் காட்டும், கடித்தால் விஷத்தை ஏற்றி இறக்கும்."
+    },
+    {
+     "number": 2,
+     "poet": "காளமேகப் புலவர் (காவிரி & குதிரை)",
+     "tamil": [
+      "ஓடக் குதிக்கின்ற தொன்றுமொரு கால்வழியே",
+      "வாடப் பயிரை வளர்க்கின்ற - தோடிவந்து",
+      "காவிலுறும் பூவை நசுக்குவதால் காவிரியும்",
+      "மேவும் குதிரையும் ஒன்றே மெய்."
+     ],
+     "english": "Double Meaning (River Cauvery vs Running Horse):\n- River Cauvery flows in channels, nourishes crops, and gently touches flowers in groves.\n- The horse leaps forward, moves on legs (kaal), feeds on green grass, and steps on flowers.",
+     "explanation": "விளக்கம் (சிலேடை): காவிரியும் குதிரையும் ஒன்றே. காவிரி ஓடும்போது கால்வாய்கள் வழியே பாயும், காய்ந்துபோகும் பயிர்களை வளர்க்கும், சோலைகளில் பூக்களை அலை மோதி நசுக்கும். குதிரையும் கால்களைப் பயன்படுத்தித் துள்ளிக் குதித்து ஓடும், பசி ஆற பயிரை உண்ணும், ஓடும் வழியில் பூக்களைத் மிதித்து நசுக்கும்."
+    }
+   ]
+  },
+  "tamil_proverbs": {
+   "title": "தமிழ் பழமொழிகள் (Tamil Proverbs)",
+   "description": "Wise traditional proverbs explaining deep moral values with origins.",
+   "poems": [
+    {
+     "number": 1,
+     "poet": "தமிழ் மரபு",
+     "tamil": [
+      "ஆத்திரக்காரனுக்குப் புத்தி மட்டு."
+     ],
+     "english": "An angry person's intellect is limited and flawed.",
+     "explanation": "விளக்கம்: ஒரு மனிதன் கோபப்படும்போது அவனது பகுத்தறியும் திறன் முற்றிலும் மங்கிவிடுகிறது; அதனால் அவன் எடுக்கும் முடிவுகள் தவறாக அமையும். எனவே பொறுமை அவசியம்."
+    },
+    {
+     "number": 2,
+     "poet": "தமிழ் மரபு",
+     "tamil": [
+      "அகல உழுவதை விட ஆழ உழுவதே மேல்."
+     ],
+     "english": "Ploughing deep is better than ploughing wide (Focus on depth over superficial expanse).",
+     "explanation": "விளக்கம்: விவசாயத்தில் நிலத்தை அகலமாக உழுவதை விட, ஆழமாக உழுதால் தான் பயிர்கள் நல்ல சத்துக்களைப் பெறும். அதே போல, பல விஷயங்களை மேலோட்டமாகக் கற்பதை விட, ஒரு விஷயத்தை ஆழமாகவும் தெளிவாகவும் கற்க வேண்டும்."
+    }
+   ]
+  }
+ }
+}

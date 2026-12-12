@@ -1,0 +1,68 @@
+{
+ "note": "India dates. Each date was found in two published calendars (listed in sources). Festivals whose sources disagreed are left out.",
+ "festivals": [
+  {
+   "date": "2026-11-24",
+   "ta": "கார்த்திகை தீபம்",
+   "en": "Karthigai Deepam",
+   "sources": [
+    "https://www.drikpanchang.com/festivals/karthigai-deepam/karthigai-deepam-date-time.html?year=2026",
+    "https://www.festivalsofindia.in/karthigai_deepam/"
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "ta": "தைப்பூசம்",
+   "en": "Thai Poosam",
+   "sources": [
+    "https://www.drikpanchang.com/festivals/thaipusam/tamil-thaipusam-date.html?year=2027",
+    "https://www.officeholidays.com/holidays/india/tamil-nadu/thaipusam"
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "ta": "மகா சிவராத்திரி",
+   "en": "Maha Shivaratri",
+   "sources": [
+    "https://www.drikpanchang.com/festivals/maha-shivaratri/maha-shivaratri-date-time.html",
+    "https://dekhopanchang.com/en/festivals/maha-shivaratri/2027"
+   ]
+  },
+  {
+   "date": "2027-05-20",
+   "ta": "வைகாசி விசாகம்",
+   "en": "Vaikasi Visakam",
+   "sources": [
+    "https://www.drikpanchang.com/festivals/vaikasi-visakam/vaikasi-visakam-date-time.html?year=2027",
+    "https://www.hindu-blog.com/2019/05/vaikasi-visakam-importance-of-vaigasi.html"
+   ]
+  },
+  {
+   "date": "2027-09-04",
+   "ta": "விநாயகர் சதுர்த்தி",
+   "en": "Vinayagar Chathurthi",
+   "sources": [
+    "https://hindutone.com/festivals/vinayak-chavithi-2027-dates/",
+    "https://qppstudio.net/publicholidays2027/india-tamil-nadu.htm"
+   ]
+  },
+  {
+   "date": "2027-10-09",
+   "ta": "விஜயதசமி",
+   "en": "Vijayadashami",
+   "sources": [
+    "https://www.goodreturns.in/news/tamil-nadu-holidays-2027-government-announces-24-public-holidays-check-full-list-and-long-weekends-1543037.html",
+    "https://qppstudio.net/publicholidays2027/india-tamil-nadu.htm"
+   ]
+  },
+  {
+   "date": "2027-10-28",
+   "ta": "தீபாவளி",
+   "en": "Deepavali",
+   "sources": [
+    "https://www.goodreturns.in/news/tamil-nadu-holidays-2027-government-announces-24-public-holidays-check-full-list-and-long-weekends-1543037.html",
+    "https://qppstudio.net/publicholidays2027/india-tamil-nadu.htm"
+   ]
+  }
+ ]
+}

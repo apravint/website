@@ -1,0 +1,558 @@
+{
+  "அமுது": {
+    "tamil": "உணவு, தேவாமிர்தம், இனிமை",
+    "english": "Nectar, sweet food, or sweetness"
+  },
+  "ஆழி": {
+    "tamil": "கடல், சக்கரம், மோதிரம்",
+    "english": "Ocean, wheel, or ring"
+  },
+  "மதி": {
+    "tamil": "அறிவு, சந்திரன்",
+    "english": "Intellect, wisdom, or Moon"
+  },
+  "ஞாயிறு": {
+    "tamil": "சூரியன்",
+    "english": "The Sun"
+  },
+  "திங்கள்": {
+    "tamil": "சந்திரன், நிலா, மாதம், திங்கட்கிழமை",
+    "english": "The Moon, month, or Monday"
+  },
+  "புனல்": {
+    "tamil": "நீர், வெள்ளம்",
+    "english": "Water or stream"
+  },
+  "வரை": {
+    "tamil": "மலை, எல்லை, மூங்கில்",
+    "english": "Mountain, boundary, or bamboo"
+  },
+  "கானம்": {
+    "tamil": "காடு, இசை, பொன்",
+    "english": "Forest, music/song, or gold"
+  },
+  "அறம்": {
+    "tamil": "தர்மம், புண்ணியம், ஒழுக்கம்",
+    "english": "Righteousness, virtue, or duty"
+  },
+  "திறம்": {
+    "tamil": "வலிமை, குணம், தகுதி, வகை",
+    "english": "Ability, quality, strength, or manner"
+  },
+  "மறம்": {
+    "tamil": "வீரம், பகை, பாவம், கோபம்",
+    "english": "Valor, anger, sin, or bravery"
+  },
+  "நோன்பு": {
+    "tamil": "தவம், விரதம்",
+    "english": "Penance, vow, or fasting"
+  },
+  "சரண்": {
+    "tamil": "அடைக்கலம், பற்றுக்கோடு, பாதம்",
+    "english": "Refuge, shelter, or feet"
+  },
+  "செவி": {
+    "tamil": "காது",
+    "english": "Ear"
+  },
+  "விழி": {
+    "tamil": "கண், விழித்தல்",
+    "english": "Eye or to wake up"
+  },
+  "வேய்": {
+    "tamil": "மூங்கில், உளவு பார்த்தல்",
+    "english": "Bamboo or to spy"
+  },
+  "கோல்": {
+    "tamil": "செங்கோல், தண்டு, அம்பு",
+    "english": "Scepter, rod, arrow, or staff"
+  },
+  "நோவு": {
+    "tamil": "வலி, துன்பம்",
+    "english": "Pain or suffering"
+  },
+  "மையல்": {
+    "tamil": "காதல் மயக்கம், அறியாமை",
+    "english": "Infatuation, desire, or ignorance"
+  },
+  "அயல்": {
+    "tamil": "அண்டை, பக்கம், அன்னியம்",
+    "english": "Neighboring, nearby, or foreign"
+  },
+  "மடி": {
+    "tamil": "சோம்பல், சாவு, ஆடை மடிப்பு",
+    "english": "Laziness, death, lap, or fold"
+  },
+  "துறவு": {
+    "tamil": "பற்றற்ற நிலை, சன்னியாசம்",
+    "english": "Renunciation or asceticism"
+  },
+  "சராசரம்": {
+    "tamil": "அசையும் மற்றும் அசையாப் பொருட்கள்",
+    "english": "Living and non-living entities"
+  },
+  "விந்தை": {
+    "tamil": "ஆச்சரியம், புதுமை",
+    "english": "Wonder, surprise, or miracle"
+  },
+  "வள்ளல்": {
+    "tamil": "உதாரகுணம் கொண்ட கொடையாளி",
+    "english": "Philanthropist or generous giver"
+  },
+  "கோதை": {
+    "tamil": "மாலை, பெண்",
+    "english": "Garland or woman"
+  },
+  "தார்": {
+    "tamil": "மாலை, தூசிப்படை, பனைமரம்",
+    "english": "Garland, flower, or army line"
+  },
+  "அடி": {
+    "tamil": "பாதம், செய்யுளின் வரி",
+    "english": "Feet, footstep, or a line of verse"
+  },
+  "சீர்": {
+    "tamil": "புகழ், செய்யுள் உறுப்பு, அழகு, ஒழுங்கு",
+    "english": "Metrical foot, glory, beauty, or wealth"
+  },
+  "நனி": {
+    "tamil": "மிகவும், மிகுதி",
+    "english": "Abundantly, very much"
+  },
+  "சால": {
+    "tamil": "மிகவும், மிகுதியாக",
+    "english": "Abundantly, in large quantities"
+  },
+  "கழி": {
+    "tamil": "மிகவும், உப்பங்கழி",
+    "english": "Excessively or backwater"
+  },
+  "கடி": {
+    "tamil": "காவல், வாசனை, விரைவு, கடிது",
+    "english": "Protection, fragrance, speed, or bite"
+  },
+  "கயம்": {
+    "tamil": "குளம், நீர்நிலை, யானை",
+    "english": "Water tank, depth, or elephant"
+  },
+  "செப்பு": {
+    "tamil": "சொல், உரைத்தல், செம்புப் பாத்திரம்",
+    "english": "To say, utter, or copper container"
+  },
+  "புகல்": {
+    "tamil": "சொல்லுதல், அடைக்கலம், விரும்பு",
+    "english": "To speak, refuge, or desire"
+  },
+  "பயில்": {
+    "tamil": "பழகுதல், கற்றல், தங்குதல்",
+    "english": "To learn, practice, or reside"
+  },
+  "இயல்": {
+    "tamil": "தன்மை, ஒழுக்கம், தமிழ் இலக்கணம்",
+    "english": "Nature, conduct, chapter, or grammar"
+  },
+  "இசை": {
+    "tamil": "சங்கீதம், புகழ், ஒப்புக்கொள்ளுதல்",
+    "english": "Music, fame, or agreement"
+  },
+  "துன்னல்": {
+    "tamil": "அடைதல், நெருங்குதல், தையல்",
+    "english": "To reach, approach, or sew"
+  },
+  "வெள்குதல்": {
+    "tamil": "நாணுதல், வெட்கப்படுதல்",
+    "english": "To feel shy or embarrassed"
+  },
+  "மற்று": {
+    "tamil": "பிறிது, மறுபடியும்",
+    "english": "Other, again, or helper particle"
+  },
+  "வண்மை": {
+    "tamil": "வள்ளல்தன்மை, கொடைத்திறம்",
+    "english": "Generosity, bounty, or charity"
+  },
+  "திண்மை": {
+    "tamil": "வலிமை, உறுதி",
+    "english": "Strength, stability, or firmness"
+  },
+  "ஒண்மை": {
+    "tamil": "அறிவு, அழகு, விளங்குதல்",
+    "english": "Knowledge, beauty, or brightness"
+  },
+  "மெய்": {
+    "tamil": "உண்மை, உடல்",
+    "english": "Truth or body"
+  },
+  "பொய்": {
+    "tamil": "உண்மை அல்லாதது",
+    "english": "Falsehood or lie"
+  },
+  "வாய்மை": {
+    "tamil": "உண்மை பேசுதல்",
+    "english": "Truthfulness"
+  },
+  "தூய்மை": {
+    "tamil": "சுத்தம், பரிசுத்தம்",
+    "english": "Purity or cleanliness"
+  },
+  "மாசு": {
+    "tamil": "குற்றம், அழுக்கு",
+    "english": "Flaw, stain, or dirt"
+  },
+  "புள்": {
+    "tamil": "பறவை, புல்வகை",
+    "english": "Bird or grass"
+  },
+  "பறவை": {
+    "tamil": "புள், ஆகாயத்தில் பறப்பது",
+    "english": "Bird or ocean"
+  },
+  "கார்": {
+    "tamil": "மேகம், மழைக்காலம், கறுப்பு",
+    "english": "Rain cloud, rainy season, or black"
+  },
+  "மின்": {
+    "tamil": "மின்னல், ஒளி",
+    "english": "Lightning or brightness"
+  },
+  "பனி": {
+    "tamil": "குளிர், பனித்துளி, தொழில்",
+    "english": "Dew, fog, cold, or work"
+  },
+  "வெயில்": {
+    "tamil": "சூரிய ஒளி",
+    "english": "Sunshine or heat"
+  },
+  "கனல்": {
+    "tamil": "நெருப்பு, தணல்",
+    "english": "Fire or heat"
+  },
+  "வளி": {
+    "tamil": "காற்று",
+    "english": "Wind or air"
+  },
+  "விண்": {
+    "tamil": "ஆகாயம், வானம்",
+    "english": "Sky or heaven"
+  },
+  "மண்": {
+    "tamil": "பூமி, தரை",
+    "english": "Earth, soil, or land"
+  },
+  "இடம்பம்": {
+    "tamil": "அகம்பாவம், கர்வக் கூத்து",
+    "english": "Ostentation or pride"
+  },
+  "செருக்கு": {
+    "tamil": "கர்வம், அகந்தை",
+    "english": "Pride, arrogance, or elation"
+  },
+  "அவாவறுத்தல்": {
+    "tamil": "ஆசையை ஒழித்தல்",
+    "english": "Extinction of desire"
+  },
+  "அவா": {
+    "tamil": "பேராசை, விருப்பம்",
+    "english": "Desire or greed"
+  },
+  "சினம்": {
+    "tamil": "கோபம்",
+    "english": "Anger or wrath"
+  },
+  "வெஃகல்": {
+    "tamil": "பிறர் பொருளை விரும்பல்",
+    "english": "Coveting another's property"
+  },
+  "வைகல்": {
+    "tamil": "நாள், விடியற்காலம்",
+    "english": "Day or dawn"
+  },
+  "கழிதல்": {
+    "tamil": "இறத்தல், நீங்குதல், செலவழிதல்",
+    "english": "To pass away, expire, or depart"
+  },
+  "பகை": {
+    "tamil": "எதிர்ப்பு, விரோதம்",
+    "english": "Enmity or hatred"
+  },
+  "நட்பு": {
+    "tamil": "சினேகம், தோழமை",
+    "english": "Friendship"
+  },
+  "கேண்மை": {
+    "tamil": "நட்பு, உறவு",
+    "english": "Friendship or kinship"
+  },
+  "சுற்றம்": {
+    "tamil": "உறவினர்கள், சுற்றத்தினர்",
+    "english": "Relatives or kinfolk"
+  },
+  "கிளை": {
+    "tamil": "மரக்கிளை, உறவினர் கூட்டம்",
+    "english": "Branch or relatives"
+  },
+  "அன்பு": {
+    "tamil": "பாசம், நேயம்",
+    "english": "Love or affection"
+  },
+  "அருள்": {
+    "tamil": "கருணை, அருள் நெறி",
+    "english": "Grace, mercy, or benevolence"
+  },
+  "ஈகை": {
+    "tamil": "கொடை, வழங்குதல்",
+    "english": "Charity or giving"
+  },
+  "விருந்தோம்பல்": {
+    "tamil": "விருந்தினரை உபசரித்தல்",
+    "english": "Hospitality"
+  },
+  "ஒப்புரவு": {
+    "tamil": "உலக நடைமுறைக்கு ஏற்ப உதவுதல்",
+    "english": "Social duty or benevolence"
+  },
+  "பண்பு": {
+    "tamil": "நற்குணம், குணம்",
+    "english": "Character, virtue, or culture"
+  },
+  "சால்பு": {
+    "tamil": "நற்பண்புகளின் நிறைவு",
+    "english": "Nobility, excellence, or perfect virtue"
+  },
+  "நாண்": {
+    "tamil": "வெட்கம், பழிக்கு அஞ்சுதல்",
+    "english": "Shyness or fear of sin"
+  },
+  "குடிமை": {
+    "tamil": "நல்ல குடிப்பிறப்பு, குடியுரிமை",
+    "english": "Noble birth or citizenship"
+  },
+  "ஊக்கம்": {
+    "tamil": "முயற்சி, மனவலிமை",
+    "english": "Energy, enthusiasm, or motivation"
+  },
+  "மடிமை": {
+    "tamil": "சோம்பேறித்தனம்",
+    "english": "Laziness"
+  },
+  "முயற்சி": {
+    "tamil": "உழைப்பு, ஊக்கம்",
+    "english": "Effort or perseverance"
+  },
+  "இடுக்கண்": {
+    "tamil": "துன்பம், கஷ்டம்",
+    "english": "Affliction, suffering, or distress"
+  },
+  "இன்பம்": {
+    "tamil": "மகிழ்ச்சி",
+    "english": "Pleasure or joy"
+  },
+  "துன்பம்": {
+    "tamil": "வேதனை, கவலை",
+    "english": "Pain, grief, or sorrow"
+  },
+  "அல்லல்": {
+    "tamil": "துன்பம், கவலை, நரக வேதனை",
+    "english": "Affliction or distress"
+  },
+  "இடமற்று": {
+    "tamil": "வசதி இல்லாமல்",
+    "english": "Without space or convenience"
+  },
+  "ஆற்றல்": {
+    "tamil": "வலிமை, செயல் திறன், பொறுத்துக் கொள்ளுதல்",
+    "english": "Ability, energy, power, or endurance"
+  },
+  "நவில்": {
+    "tamil": "சொல்லுதல், பயிலுதல்",
+    "english": "To speak, declare, or practice"
+  },
+  "அமிர்தம்": {
+    "tamil": "சாவா மருந்து, இனிமையானது",
+    "english": "Nectar of immortality or sweet drink"
+  },
+  "நஞ்சு": {
+    "tamil": "விஷம்",
+    "english": "Poison"
+  },
+  "அழல்": {
+    "tamil": "நெருப்பு, பொறாமை",
+    "english": "Fire, heat, or jealousy"
+  },
+  "அழகு": {
+    "tamil": "எழில், வனப்பு",
+    "english": "Beauty"
+  },
+  "வனப்பு": {
+    "tamil": "அழகு",
+    "english": "Beauty or elegance"
+  },
+  "எழில்": {
+    "tamil": "அழகு, இளமை",
+    "english": "Beauty or grace"
+  },
+  "தொன்மை": {
+    "tamil": "பழமை, பழங்காலம்",
+    "english": "Antiquity or ancientness"
+  },
+  "அண்மை": {
+    "tamil": "அருகாமை, சமீபம்",
+    "english": "Proximity or nearness"
+  },
+  "சேய்மை": {
+    "tamil": "தொலைவு, தூரம்",
+    "english": "Distance or farness"
+  },
+  "காதல்": {
+    "tamil": "அன்பு, விருப்பம், பிரேமை",
+    "english": "Love, affection, or passion"
+  },
+  "வேட்கை": {
+    "tamil": "விருப்பம், தாகம்",
+    "english": "Desire, longing, or thirst"
+  },
+  "உவகை": {
+    "tamil": "மகிழ்ச்சி, களிப்பு",
+    "english": "Joy, delight, or happiness"
+  },
+  "அழுகை": {
+    "tamil": "கண்ணீர் வடித்தல்",
+    "english": "Weeping or crying"
+  },
+  "அச்சம்": {
+    "tamil": "பயம், அஞ்சுதல்",
+    "english": "Fear or dread"
+  },
+  "நாணம்": {
+    "tamil": "வெட்கம்",
+    "english": "Shyness or modesty"
+  },
+  "மடம்": {
+    "tamil": "பேதைமை, அறியாமை, துறவி இல்லம்",
+    "english": "Simplicity, ignorance, or monastery"
+  },
+  "பயிர்ப்பு": {
+    "tamil": "அருவருப்பு, தூய்மை காத்தல் (பெண்களின் நற்பண்புகளில் ஒன்று)",
+    "english": "Aversion to bad things, modesty"
+  },
+  "அறநெறி": {
+    "tamil": "தர்ம வழி",
+    "english": "Path of righteousness"
+  },
+  "அறிவு": {
+    "tamil": "ஞானம், புத்தி",
+    "english": "Knowledge or wisdom"
+  },
+  "வீடு": {
+    "tamil": "இல்லம், மோட்சம் (முக்தி)",
+    "english": "House or liberation (Moksha)"
+  },
+  "உடல்": {
+    "tamil": "மெய், தேகம்",
+    "english": "Body"
+  },
+  "உயிர்": {
+    "tamil": "ஆவி, மூச்சு",
+    "english": "Life or soul"
+  },
+  "மனம்": {
+    "tamil": "உள்ளம், நெஞ்சம்",
+    "english": "Mind or heart"
+  },
+  "உள்ளம்": {
+    "tamil": "மனம், நெஞ்சம்",
+    "english": "Heart or mind"
+  },
+  "நெஞ்சம்": {
+    "tamil": "மனம், மார்பு",
+    "english": "Heart, mind, or chest"
+  },
+  "கோயில்": {
+    "tamil": "அரண்மனை, இறை இல்லம்",
+    "english": "Temple or palace"
+  },
+  "இறைவன்": {
+    "tamil": "கடவுள், தலைவன்",
+    "english": "God or leader"
+  },
+  "தலைவன்": {
+    "tamil": "நாயகன், வழிகாட்டி",
+    "english": "Leader or husband/hero"
+  },
+  "தலைவி": {
+    "tamil": "நாயகி, தலைவி",
+    "english": "Leader or heroine/wife"
+  },
+  "புலவர்": {
+    "tamil": "கவிஞர், அறிஞர்",
+    "english": "Poet or scholar"
+  },
+  "பாடல்": {
+    "tamil": "செய்யுள், பாட்டு",
+    "english": "Song or poem"
+  },
+  "கவிதை": {
+    "tamil": "செய்யுள், பாட்டு",
+    "english": "Poem or poetry"
+  },
+  "யாப்பு": {
+    "tamil": "கவிதை இலக்கணம், கட்டுதல்",
+    "english": "Prosody or binding"
+  },
+  "தொடை": {
+    "tamil": "பாடல் வரிகளின் இணைப்பு, மாலை",
+    "english": "Rhyme scheme or garland"
+  },
+  "மோனை": {
+    "tamil": "முதல் எழுத்து ஒன்றிவருவது",
+    "english": "Alliteration (first letter matching)"
+  },
+  "எதுகை": {
+    "tamil": "இரண்டாம் எழுத்து ஒன்றிவருவது",
+    "english": "Rhyming second letters"
+  },
+  "இயைபு": {
+    "tamil": "இறுதி எழுத்து/சொல் ஒன்றிவருவது",
+    "english": "Ending rhyme"
+  },
+  "அணி": {
+    "tamil": "அழகு, அணிகலன், உவமை",
+    "english": "Rhetoric, ornament, or figure of speech"
+  },
+  "உவமை": {
+    "tamil": "ஒப்பிட்டுக் காட்டுதல்",
+    "english": "Simile or comparison"
+  },
+  "உருவகம்": {
+    "tamil": "ஒன்றாகக் காட்டுதல்",
+    "english": "Metaphor"
+  },
+  "திணை": {
+    "tamil": "ஒழுக்கம், நிலவகை, குலம்",
+    "english": "Land divisions (classical), class, or conduct"
+  },
+  "துறை": {
+    "tamil": "பாடல் பிரிவு, நீர்நிலைத் துறை, துறைமுகம்",
+    "english": "Theme, river bank, or department"
+  },
+  "அகம்": {
+    "tamil": "உள்ளம், வீடு, காதல் வாழ்க்கை",
+    "english": "Inside, home, or subjective love life"
+  },
+  "புறம்": {
+    "tamil": "வெளியே, வீரம், கொடை (சமூக வாழ்க்கை)",
+    "english": "Outside, objective life, valor, or charity"
+  },
+  "வெறி": {
+    "tamil": "மயக்கம், ஆவேசம், மணம்",
+    "english": "Frenzy, madness, or fragrance"
+  },
+  "கள்": {
+    "tamil": "மது, தேன்",
+    "english": "Toddy, wine, or honey"
+  },
+  "ததும்பு": {
+    "tamil": "நிறைந்து வழிதல், அசைதல்",
+    "english": "To overflow or shake"
+  }
+}

@@ -10,6 +10,8 @@ export interface PlayApp {
   icon: string;
   /** The app's own privacy policy, for groups without a shared one. */
   privacy?: string;
+  /** The web version on this site, under /play/. */
+  web?: string;
 }
 
 export const playUrl = (id: string) => `https://play.google.com/store/apps/details?id=${id}`;
@@ -43,6 +45,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "Sangam, Bhakti and modern Tamil poems with Thirukkural, quote cards and videos.",
     icon: "/apps/tamil-kavithai.png",
+    web: "/play/tamil/?app=full",
   },
   {
     id: "io.tamilkavithai.thirukkural",
@@ -50,6 +53,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "All 1,330 kurals with meanings, a kural a day, quizzes and a home-screen widget.",
     icon: "/apps/thirukkural.png",
+    web: "/play/tamil/?app=kural",
   },
   {
     id: "io.tamilkavithai.statusmaker",
@@ -64,6 +68,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "A Tamil prayer every day: Thevaram, Thiruvasagam, Thiruppavai and festivals.",
     icon: "/apps/bhakti.png",
+    web: "/play/tamil/?app=bhakti",
   },
   {
     id: "io.tamilkavithai.bharathi",
@@ -71,6 +76,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "Mahakavi Bharathi's poems with meanings in Tamil and English, a poem every day.",
     icon: "/apps/bharathiyar.png",
+    web: "/play/tamil/?app=bharathi",
   },
   {
     id: "io.tamilkavithai.health",
@@ -78,6 +84,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "A plain-language guide to 1,000 diseases and conditions, in your language.",
     icon: "/apps/health.png",
+    web: "/play/tamil/?app=health",
   },
   {
     id: "io.tamilkavithai.panchangam",
@@ -85,6 +92,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "Rahu kalam, nalla neram and the daily Tamil panchangam for your city.",
     icon: "/apps/panchangam.png",
+    web: "/play/tamil/?app=panchangam",
   },
   {
     id: "io.tamilkavithai.gita",
@@ -92,6 +100,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "All 701 verses of the Gita with Mahakavi Bharathiyar's Tamil translation.",
     icon: "/apps/gita.png",
+    web: "/play/tamil/?app=gita",
   },
   {
     id: "io.tamilkavithai.bible",
@@ -99,6 +108,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "The whole Bible in Tamil (IRV) with the King James English, and a verse every day.",
     icon: "/apps/bible.png",
+    web: "/play/tamil/?app=bible",
   },
   {
     id: "io.tamilkavithai.quran",
@@ -106,6 +116,7 @@ export const APPS: PlayApp[] = [
     group: "Tamil reading & devotion",
     summary: "All 6,236 ayat in the original Arabic with a Tamil translation, offline.",
     icon: "/apps/quran.png",
+    web: "/play/tamil/?app=quran",
   },
   {
     id: "io.tamilkavithai.proverbs",
@@ -134,6 +145,7 @@ export const APPS: PlayApp[] = [
     group: "Desk Clock",
     summary: "A big full-screen desk and bedside clock with OLED black and a night dimmer.",
     icon: "/apps/desk-clock.png",
+    web: "/play/desk-clock/",
   },
   {
     id: "com.apravint.deskclock.focus",
@@ -156,6 +168,7 @@ export const APPS: PlayApp[] = [
     summary: "Scan and make QR codes, even offline. Nothing you scan leaves your phone.",
     icon: "/apps/qr.png",
     privacy: "/tools/qr/privacy/",
+    web: "/play/qr/",
   },
   {
     id: "com.apravint.tools.scanner",
