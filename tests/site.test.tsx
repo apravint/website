@@ -16,13 +16,21 @@ import QrPrivacy from "@/app/tools/qr/privacy/page";
 import ScannerPrivacy from "@/app/tools/scanner/privacy/page";
 import PuthagamPrivacy from "@/app/tools/puthagam/privacy/page";
 import AgePrivacy from "@/app/tools/age/privacy/page";
+import PassportPrivacy from "@/app/tools/passport/privacy/page";
 
 describe("Header", () => {
   it("links to every section in the main navigation", () => {
     render(<Header />);
     const nav = screen.getAllByRole("navigation", { name: "Main" })[0];
     for (const item of NAV) {
-      expect(within(nav).getByRole("link", { name: item.label })).toHaveAttribute("href", expect.stringMatching(new RegExp(`^${item.href.replace(/\/$/, "")}/?$`)));
+      expect(
+        within(nav).getByRole("link", { name: item.label }),
+      ).toHaveAttribute(
+        "href",
+        expect.stringMatching(
+          new RegExp(`^${item.href.replace(/\/$/, "")}/?$`),
+        ),
+      );
     }
   });
 
@@ -33,7 +41,10 @@ describe("Header", () => {
     expect(screen.getAllByRole("navigation", { name: "Main" })).toHaveLength(1);
 
     await userEvent.click(toggle);
-    expect(screen.getByRole("button", { name: "Close menu" })).toHaveAttribute("aria-expanded", "true");
+    expect(screen.getByRole("button", { name: "Close menu" })).toHaveAttribute(
+      "aria-expanded",
+      "true",
+    );
     expect(screen.getAllByRole("navigation", { name: "Main" })).toHaveLength(2);
   });
 
@@ -63,7 +74,10 @@ describe("Footer", () => {
     const github = screen.getByRole("link", { name: "GitHub" });
     expect(github).toHaveAttribute("target", "_blank");
     expect(github).toHaveAttribute("rel", expect.stringContaining("noopener"));
-    expect(screen.getByRole("link", { name: /Privacy/ })).toHaveAttribute("href", expect.stringMatching(/^\/legal\/?$/));
+    expect(screen.getByRole("link", { name: /Privacy/ })).toHaveAttribute(
+      "href",
+      expect.stringMatching(/^\/legal\/?$/),
+    );
   });
 
   it("has no axe violations", async () => {
@@ -75,8 +89,12 @@ describe("Footer", () => {
 describe("NotFound", () => {
   it("offers a way back home", () => {
     render(<NotFound />);
-    expect(screen.getByRole("heading", { level: 1, name: "Page not found" })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Go to the home page" })).toHaveAttribute("href", "/");
+    expect(
+      screen.getByRole("heading", { level: 1, name: "Page not found" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("link", { name: "Go to the home page" }),
+    ).toHaveAttribute("href", "/");
   });
 });
 
@@ -84,8 +102,21 @@ describe("Home page", () => {
   it("has a single h1 and links to each section", async () => {
     const { container } = render(<Home />);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
-    for (const href of ["/apps/", "/thirukkural/", "/kavithai/", "/calendar/", "/markets/", "/arcade/", "/tv/", "/ai/"]) {
-      expect(container.querySelector(`a[href="${href}"], a[href="${href.slice(0, -1)}"]`)).not.toBeNull();
+    for (const href of [
+      "/apps/",
+      "/thirukkural/",
+      "/kavithai/",
+      "/calendar/",
+      "/markets/",
+      "/arcade/",
+      "/tv/",
+      "/ai/",
+    ]) {
+      expect(
+        container.querySelector(
+          `a[href="${href}"], a[href="${href.slice(0, -1)}"]`,
+        ),
+      ).not.toBeNull();
     }
     expect(await axe(container)).toHaveNoViolations();
   });
@@ -94,12 +125,21 @@ describe("Home page", () => {
 describe("IRAM Launcher privacy policy", () => {
   it("names the app, discloses AdMob and Play Billing, and offers a contact", async () => {
     const { container } = render(<LauncherPrivacy />);
-    expect(screen.getByRole("heading", { level: 1, name: "IRAM Launcher — Privacy Policy" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: "IRAM Launcher — Privacy Policy",
+      }),
+    ).toBeInTheDocument();
     expect(screen.getByText(/com\.apravint\.iramlauncher/)).toBeInTheDocument();
-    expect(screen.getByRole("heading", { level: 2, name: "Ads" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 2, name: "Ads" }),
+    ).toBeInTheDocument();
     expect(container).toHaveTextContent(/Google AdMob/);
     expect(container).toHaveTextContent(/Pro is bought through Google Play/);
-    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(
+      screen.getByRole("link", { name: "apravint@gmail.com" }),
+    ).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
 });
@@ -107,18 +147,31 @@ describe("IRAM Launcher privacy policy", () => {
 describe("City Guides privacy policy", () => {
   it("names the Dubai and Singapore apps, discloses location, fetched data, AdMob and a contact", async () => {
     const { container } = render(<CityGuidesPrivacy />);
-    expect(screen.getByRole("heading", { level: 1, name: "City Guides apps — Privacy Policy" })).toBeInTheDocument();
-    expect(screen.getByText(/com\.apravint\.cityguide\.dubai/)).toBeInTheDocument();
-    expect(screen.getByText(/com\.apravint\.cityguide\.singapore/)).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: "City Guides apps — Privacy Policy",
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/com\.apravint\.cityguide\.dubai/),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText(/com\.apravint\.cityguide\.singapore/),
+    ).toBeInTheDocument();
     expect(container).toHaveTextContent(/Singapore Guide: Offline Map/);
     expect(container).toHaveTextContent(/only on your phone/);
     expect(container).toHaveTextContent(/Open-Meteo/);
     expect(container).toHaveTextContent(/European Central Bank/);
     expect(container).toHaveTextContent(/Google Translate/);
     expect(container).toHaveTextContent(/Google ML Kit/);
-    expect(screen.getByRole("heading", { level: 2, name: "Ads" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 2, name: "Ads" }),
+    ).toBeInTheDocument();
     expect(container).toHaveTextContent(/Google AdMob/);
-    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(
+      screen.getByRole("link", { name: "apravint@gmail.com" }),
+    ).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
 });
@@ -126,14 +179,23 @@ describe("City Guides privacy policy", () => {
 describe("QR Scanner & Maker privacy page", () => {
   it("states what stays on the phone, the camera use and the ads", async () => {
     const { container } = render(<QrPrivacy />);
-    expect(screen.getByRole("heading", { level: 1, name: "QR Scanner & Maker — Privacy Policy" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: "QR Scanner & Maker — Privacy Policy",
+      }),
+    ).toBeInTheDocument();
     expect(screen.getByText(/com\.apravint\.tools\.qr/)).toBeInTheDocument();
-    expect(screen.getByRole("heading", { level: 2, name: "The camera" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 2, name: "The camera" }),
+    ).toBeInTheDocument();
     expect(container).toHaveTextContent(/never sent to us or to anyone else/);
     expect(container).toHaveTextContent(/not backed up/);
     expect(container).toHaveTextContent(/Ad privacy choices/);
     expect(container).toHaveTextContent(/Google AdMob/);
-    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(
+      screen.getByRole("link", { name: "apravint@gmail.com" }),
+    ).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
 });
@@ -141,19 +203,42 @@ describe("QR Scanner & Maker privacy page", () => {
 describe("Doc Scanner privacy page", () => {
   it("states where scans stay, what ML Kit may send and the ads", async () => {
     const { container } = render(<ScannerPrivacy />);
-    expect(screen.getByRole("heading", { level: 1, name: "Doc Scanner: Privacy Policy" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: "Doc Scanner: Privacy Policy",
+      }),
+    ).toBeInTheDocument();
     expect(screen.getByText("com.apravint.tools.scanner")).toBeInTheDocument();
-    expect(screen.getByRole("heading", { level: 2, name: "Scanning and the camera" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { level: 2, name: "What Google Play services may send to Google" })).toBeInTheDocument();
-    expect(container).toHaveTextContent(/The app does not send your scans to us or to anyone else/);
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: "Scanning and the camera",
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: "What Google Play services may send to Google",
+      }),
+    ).toBeInTheDocument();
+    expect(container).toHaveTextContent(
+      /The app does not send your scans to us or to anyone else/,
+    );
     expect(container).toHaveTextContent(/not included in Android backups/);
     expect(container).toHaveTextContent(/Ad privacy choices/);
     expect(container).toHaveTextContent(/There is no banner/);
-    expect(screen.getByRole("link", { name: "https://developers.google.com/ml-kit/android-data-disclosure" })).toHaveAttribute(
+    expect(
+      screen.getByRole("link", {
+        name: "https://developers.google.com/ml-kit/android-data-disclosure",
+      }),
+    ).toHaveAttribute(
       "href",
       "https://developers.google.com/ml-kit/android-data-disclosure",
     );
-    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(
+      screen.getByRole("link", { name: "apravint@gmail.com" }),
+    ).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
 });
@@ -161,14 +246,33 @@ describe("Doc Scanner privacy page", () => {
 describe("Puthagam privacy page", () => {
   it("states what the developer collects, what goes to the AI service and the ads", async () => {
     const { container } = render(<PuthagamPrivacy />);
-    expect(screen.getByRole("heading", { level: 1, name: "Puthagam privacy policy" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { level: 2, name: "What the developer collects" })).toBeInTheDocument();
-    expect(screen.getByRole("heading", { level: 2, name: "What goes to your AI service" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: "Puthagam privacy policy",
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: "What the developer collects",
+      }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 2,
+        name: "What goes to your AI service",
+      }),
+    ).toBeInTheDocument();
     expect(container).toHaveTextContent(/Last updated: 6 December 2026/);
     expect(container).toHaveTextContent(/Keystore-backed secure storage/);
     expect(container).toHaveTextContent(/Ad privacy choices/);
-    expect(container).toHaveTextContent(/No ads are shown while a book is being written or read/);
-    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(container).toHaveTextContent(
+      /No ads are shown while a book is being written or read/,
+    );
+    expect(
+      screen.getByRole("link", { name: "apravint@gmail.com" }),
+    ).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
 });
@@ -176,19 +280,68 @@ describe("Puthagam privacy page", () => {
 describe("Age Calculator privacy page", () => {
   it("states that dates stay on the phone, what is saved and the ads", async () => {
     const { container } = render(<AgePrivacy />);
-    expect(screen.getByRole("heading", { level: 1, name: "Age Calculator: Privacy Policy" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: "Age Calculator: Privacy Policy",
+      }),
+    ).toBeInTheDocument();
     expect(screen.getByText("com.apravint.tools.age")).toBeInTheDocument();
-    expect(screen.getByRole("heading", { level: 2, name: "The dates you enter" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 2, name: "The dates you enter" }),
+    ).toBeInTheDocument();
     expect(container).toHaveTextContent(/Last updated: 6 December 2026/);
-    expect(container).toHaveTextContent(/The app never sends the dates you enter to us or to anyone else/);
+    expect(container).toHaveTextContent(
+      /The app never sends the dates you enter to us or to anyone else/,
+    );
     expect(container).toHaveTextContent(/not included in Android backups/);
-    expect(container).toHaveTextContent(/one small banner at the bottom of the screen/);
+    expect(container).toHaveTextContent(
+      /one small banner at the bottom of the screen/,
+    );
     expect(container).toHaveTextContent(/Ad privacy choices/);
-    expect(screen.getByRole("link", { name: "https://policies.google.com/technologies/partner-sites" })).toHaveAttribute(
+    expect(
+      screen.getByRole("link", {
+        name: "https://policies.google.com/technologies/partner-sites",
+      }),
+    ).toHaveAttribute(
       "href",
       "https://policies.google.com/technologies/partner-sites",
     );
-    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(
+      screen.getByRole("link", { name: "apravint@gmail.com" }),
+    ).toHaveAttribute("href", "mailto:apravint@gmail.com");
+    expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("Passport Photo Maker privacy page", () => {
+  it("states that photos are processed on the phone, the permissions and the ads", async () => {
+    const { container } = render(<PassportPrivacy />);
+    expect(
+      screen.getByRole("heading", {
+        level: 1,
+        name: "Passport Photo Maker: Privacy Policy",
+      }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("com.apravint.tools.passport")).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { level: 2, name: "Your photo" }),
+    ).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Last updated: 12 December 2026/);
+    expect(container).toHaveTextContent(/The photo is not uploaded anywhere/);
+    expect(container).toHaveTextContent(/does not ask for the camera, storage/);
+    expect(container).toHaveTextContent(/Ad privacy choices/);
+    expect(
+      screen.getByRole("link", {
+        name: "https://policies.google.com/technologies/partner-sites",
+      }),
+    ).toHaveAttribute(
+      "href",
+      "https://policies.google.com/technologies/partner-sites",
+    );
+    expect(
+      screen.getByRole("link", { name: "apravint@gmail.com" }),
+    ).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
   });
 });
