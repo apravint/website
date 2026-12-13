@@ -17,6 +17,7 @@ import ScannerPrivacy from "@/app/tools/scanner/privacy/page";
 import PuthagamPrivacy from "@/app/tools/puthagam/privacy/page";
 import AgePrivacy from "@/app/tools/age/privacy/page";
 import PassportPrivacy from "@/app/tools/passport/privacy/page";
+import SensiPrivacy from "@/app/sensi/privacy/page";
 
 describe("Header", () => {
   it("links to every section in the main navigation", () => {
@@ -343,5 +344,24 @@ describe("Passport Photo Maker privacy page", () => {
       screen.getByRole("link", { name: "apravint@gmail.com" }),
     ).toHaveAttribute("href", "mailto:apravint@gmail.com");
     expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("Sensi Pro privacy page", () => {
+  it("states that nothing is collected, no ads, no permissions and the backup", () => {
+    const { container } = render(<SensiPrivacy />);
+    expect(
+      screen.getByRole("heading", { level: 1, name: "Sensi Pro: Privacy Policy" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("com.apravint.sensi")).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Last updated: 13 December 2026/);
+    expect(container).toHaveTextContent(/collects nothing/);
+    expect(container).toHaveTextContent(/no ads, no analytics/);
+    expect(container).toHaveTextContent(/does not ask for any permissions/);
+    expect(container).toHaveTextContent(/Google backup/);
+    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute(
+      "href",
+      "mailto:apravint@gmail.com",
+    );
   });
 });
