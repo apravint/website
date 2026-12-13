@@ -52,8 +52,9 @@ describe("NAV", () => {
 });
 
 describe("APPS", () => {
-  it("lists the 21 live Play apps with unique package names", () => {
-    expect(APPS).toHaveLength(21);
+  it("lists the 22 live Play apps with unique package names", () => {
+    expect(APPS).toHaveLength(22);
+    expect(APPS.map((a) => a.id)).toContain("com.apravint.puthagam");
     const ids = APPS.map((a) => a.id);
     expect(new Set(ids).size).toBe(ids.length);
   });
