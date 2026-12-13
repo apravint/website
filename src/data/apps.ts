@@ -179,6 +179,14 @@ export const APPS: PlayApp[] = [
     privacy: "/tools/scanner/privacy/",
   },
   {
+    id: "com.apravint.tools.passport",
+    name: "Passport Photo Maker",
+    group: "Tools",
+    summary: "Passport and visa photos at home: right size, plain background, print or upload.",
+    icon: "/apps/passport-photo.png",
+    privacy: "/tools/passport/privacy/",
+  },
+  {
     id: "com.apravint.iramlauncher",
     name: "IRAM Launcher: Tiling & Dock",
     group: "Tools",
