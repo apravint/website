@@ -187,6 +187,14 @@ export const APPS: PlayApp[] = [
     privacy: "/launcher/privacy/",
   },
   {
+    id: "com.apravint.puthagam",
+    name: "Puthagam: AI Gift Book Writer",
+    group: "Tools",
+    summary: "Write a gift story or poems in Tamil or English with AI, then share it as a PDF.",
+    icon: "/apps/puthagam.png",
+    privacy: "/tools/puthagam/privacy/",
+  },
+  {
     id: "com.apravint.cityguide.dubai",
     name: "Dubai Travel Guide: Offline",
     group: "Travel guides",
