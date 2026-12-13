@@ -18,6 +18,7 @@ import PuthagamPrivacy from "@/app/tools/puthagam/privacy/page";
 import AgePrivacy from "@/app/tools/age/privacy/page";
 import PassportPrivacy from "@/app/tools/passport/privacy/page";
 import SensiPrivacy from "@/app/sensi/privacy/page";
+import TamilWidgetsPrivacy from "@/app/tamilwidgets/privacy/page";
 
 describe("Header", () => {
   it("links to every section in the main navigation", () => {
@@ -363,5 +364,26 @@ describe("Sensi Pro privacy page", () => {
       "href",
       "mailto:apravint@gmail.com",
     );
+  });
+});
+
+describe("Tamil Widgets privacy page", () => {
+  it("states that nothing is collected, no location, no permissions and the backup", async () => {
+    const { container } = render(<TamilWidgetsPrivacy />);
+    expect(
+      screen.getByRole("heading", { level: 1, name: "Tamil Widgets: Privacy Policy" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("com.apravint.tamilwidgets")).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Last updated: 13 December 2026/);
+    expect(container).toHaveTextContent(/collects nothing/);
+    expect(container).toHaveTextContent(/does not use your location/);
+    expect(container).toHaveTextContent(/no ads, no analytics/);
+    expect(container).toHaveTextContent(/does not ask for any permissions/);
+    expect(container).toHaveTextContent(/Google backup/);
+    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute(
+      "href",
+      "mailto:apravint@gmail.com",
+    );
+    expect(await axe(container)).toHaveNoViolations();
   });
 });
