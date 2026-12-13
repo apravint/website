@@ -19,6 +19,7 @@ import AgePrivacy from "@/app/tools/age/privacy/page";
 import PassportPrivacy from "@/app/tools/passport/privacy/page";
 import SensiPrivacy from "@/app/sensi/privacy/page";
 import TamilWidgetsPrivacy from "@/app/tamilwidgets/privacy/page";
+import SiteReportPrivacy from "@/app/sitereport/privacy/page";
 
 describe("Header", () => {
   it("links to every section in the main navigation", () => {
@@ -379,6 +380,26 @@ describe("Tamil Widgets privacy page", () => {
     expect(container).toHaveTextContent(/does not use your location/);
     expect(container).toHaveTextContent(/no ads, no analytics/);
     expect(container).toHaveTextContent(/does not ask for any permissions/);
+    expect(container).toHaveTextContent(/Google backup/);
+    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute(
+      "href",
+      "mailto:apravint@gmail.com",
+    );
+    expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("Site Report privacy page", () => {
+  it("states that projects stay on the phone, no ads, Play billing and the backup", async () => {
+    const { container } = render(<SiteReportPrivacy />);
+    expect(
+      screen.getByRole("heading", { level: 1, name: "Site Report: Privacy Policy" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("com.apravint.sitereport")).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Last updated: 13 December 2026/);
+    expect(container).toHaveTextContent(/stay on your phone/);
+    expect(container).toHaveTextContent(/no ads, no analytics/);
+    expect(container).toHaveTextContent(/Google Play handles the payment/);
     expect(container).toHaveTextContent(/Google backup/);
     expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute(
       "href",
