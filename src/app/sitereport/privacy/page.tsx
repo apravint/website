@@ -19,7 +19,7 @@ export default function SiteReportPrivacy() {
           Site Report: Privacy Policy
         </h1>
         <article className="mt-8 space-y-4 leading-relaxed [&_h2]:mt-8 [&_h2]:font-display [&_h2]:text-2xl [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1">
-          <p className="eyebrow">Last updated: 13 December 2026</p>
+          <p className="eyebrow">Last updated: 15 December 2026</p>
           <p>
             Site Report (&quot;the app&quot;, package <code>com.apravint.sitereport</code>)
             is made by Pravin Tamilan. It lets you record site issues with
@@ -61,18 +61,16 @@ export default function SiteReportPrivacy() {
 
           <h2>Ads, analytics and accounts</h2>
           <p>
-            There are no ads, no analytics and no account. The app connects to
-            the internet only for Google Play when you buy or restore Site
-            Report Pro, and to open web links you tap. Google Play handles the
-            payment under its own terms; we do not receive your payment
-            details.
+            There are no ads, no analytics and no account. The app does not
+            use the internet; web links you tap open in your browser. You buy
+            the app on Google Play, and Google handles the payment under its
+            own terms; we do not receive your payment details.
           </p>
 
           <h2>Permissions</h2>
           <p>
-            The app asks for no camera, storage, location, contacts or
-            microphone permission. The only permissions it uses are the ones
-            Google Play purchases need.
+            The app does not ask for any permissions: no camera, storage,
+            location, contacts, microphone or internet.
           </p>
 
           <h2>Children</h2>
