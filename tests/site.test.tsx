@@ -20,6 +20,7 @@ import PassportPrivacy from "@/app/tools/passport/privacy/page";
 import SensiPrivacy from "@/app/sensi/privacy/page";
 import TamilWidgetsPrivacy from "@/app/tamilwidgets/privacy/page";
 import SiteReportPrivacy from "@/app/sitereport/privacy/page";
+import RentBookPrivacy from "@/app/rentbook/privacy/page";
 
 describe("Header", () => {
   it("links to every section in the main navigation", () => {
@@ -401,6 +402,28 @@ describe("Site Report privacy page", () => {
     expect(container).toHaveTextContent(/no ads, no analytics/);
     expect(container).toHaveTextContent(/Google handles the payment/);
     expect(container).toHaveTextContent(/does not ask for any permissions/);
+    expect(container).toHaveTextContent(/Google backup/);
+    expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute(
+      "href",
+      "mailto:apravint@gmail.com",
+    );
+    expect(await axe(container)).toHaveNoViolations();
+  });
+});
+
+describe("Rent Book privacy page", () => {
+  it("states that records stay on the phone, no ads, the reminder permissions and the backup", async () => {
+    const { container } = render(<RentBookPrivacy />);
+    expect(
+      screen.getByRole("heading", { level: 1, name: "Rent Book: Privacy Policy" }),
+    ).toBeInTheDocument();
+    expect(screen.getByText("com.apravint.rentbook")).toBeInTheDocument();
+    expect(container).toHaveTextContent(/Last updated: 15 December 2026/);
+    expect(container).toHaveTextContent(/records stay on your phone/);
+    expect(container).toHaveTextContent(/no ads, no analytics/);
+    expect(container).toHaveTextContent(/Google handles the payment/);
+    expect(container).toHaveTextContent(/only if you turn on rent reminders/);
+    expect(container).toHaveTextContent(/sent only if you press send/);
     expect(container).toHaveTextContent(/Google backup/);
     expect(screen.getByRole("link", { name: "apravint@gmail.com" })).toHaveAttribute(
       "href",
