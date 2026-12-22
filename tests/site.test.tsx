@@ -298,6 +298,14 @@ describe("Age Calculator privacy page", () => {
     expect(container).toHaveTextContent(
       /The app never sends the dates you enter to us or to anyone else/,
     );
+    expect(container).toHaveTextContent(
+      /This page covers Age Calculator version 1\.0/,
+    );
+    expect(
+      screen.getByRole("link", {
+        name: "https://apravint.github.io/privacy/age/",
+      }),
+    ).toHaveAttribute("href", "https://apravint.github.io/privacy/age/");
     expect(container).toHaveTextContent(/not included in Android backups/);
     expect(container).toHaveTextContent(
       /one small banner at the bottom of the screen/,
