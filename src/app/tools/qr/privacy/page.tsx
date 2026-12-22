@@ -20,7 +20,7 @@ export default function QrPrivacy() {
           For QR Scanner &amp; Maker: Offline by Pravin Tamilan on Android (com.apravint.tools.qr).
         </p>
         <article className="mt-8 space-y-4 leading-relaxed [&_h2]:mt-8 [&_h2]:font-display [&_h2]:text-2xl [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1">
-          <p className="eyebrow">Last updated: November 28, 2026</p>
+          <p className="eyebrow">Last updated: December 22, 2026</p>
           <p>
             QR Scanner &amp; Maker reads and makes QR codes and barcodes. It has no accounts and no sign-in, and it
             does not ask for your name, email or phone number. In short: what you scan and make stays on your phone.
@@ -49,6 +49,11 @@ export default function QrPrivacy() {
             <li>
               When you save a code, the picture goes to your phone&apos;s gallery. When you share a code, it goes only
               to the app you choose.
+            </li>
+            <li>
+              Payment codes (UPI, Bharat QR, PayNow and other merchant codes) are read on your phone. The app never
+              handles money, PINs or bank details. When you tap &quot;Pay with UPI app&quot; and confirm, the code is
+              handed to the UPI app you choose on your phone; the app sends nothing anywhere itself.
             </li>
             <li>
               The app never opens a link by itself. It shows you the full address first and opens it only when you tap

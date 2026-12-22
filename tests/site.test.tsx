@@ -195,6 +195,7 @@ describe("QR Scanner & Maker privacy page", () => {
     ).toBeInTheDocument();
     expect(container).toHaveTextContent(/never sent to us or to anyone else/);
     expect(container).toHaveTextContent(/not backed up/);
+    expect(container).toHaveTextContent(/never handles money, PINs or bank details/);
     expect(container).toHaveTextContent(/Ad privacy choices/);
     expect(container).toHaveTextContent(/Google AdMob/);
     expect(
