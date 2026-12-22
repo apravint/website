@@ -10,14 +10,23 @@ export const metadata: Metadata = {
 const EMAIL = "apravint@gmail.com";
 const link = "text-accent hover:underline break-all";
 const PARTNER_SITES = "https://policies.google.com/technologies/partner-sites";
+const CURRENT_POLICY = "https://apravint.github.io/privacy/age/";
 
-/** Linked from the Age Calculator app's Privacy page and its Google Play listing. Kept static so store reviewers can read it. */
+/** Linked from the Privacy page of Age Calculator 1.0. From 1.1 the app and Google Play link to CURRENT_POLICY instead. */
 export default function AgePrivacy() {
   return (
     <Page>
       <div className="mx-auto max-w-2xl">
         <h1 className="font-display text-4xl sm:text-5xl tracking-tight">Age Calculator: Privacy Policy</h1>
         <article className="mt-8 space-y-4 leading-relaxed [&_h2]:mt-8 [&_h2]:font-display [&_h2]:text-2xl [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1">
+          <p className="rounded-md border border-line p-4">
+            This page covers Age Calculator version 1.0. The current privacy policy, for version 1.1 and later, is
+            at{" "}
+            <a className={link} href={CURRENT_POLICY}>
+              {CURRENT_POLICY}
+            </a>
+            .
+          </p>
           <p className="eyebrow">Last updated: 6 December 2026</p>
           <p>
             Age Calculator (&quot;the app&quot;, package <code>com.apravint.tools.age</code>) is made by Pravin
